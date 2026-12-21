@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="fiche" data-icone-page="33" data-famille="gibbeuse-croissante">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>« à porter » · clip n° 34 · Sélénophone</title>
+<meta name="description" content="Clip n° 34 d’Emma Delune : dans la lumière rouge.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-fiche">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Didone</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un clip au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les clips en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+  <a id="btn-suite" class="dock-btn" href="../pages/suite.html" aria-label="Vidéos à la suite"><span class="dock-ico" aria-hidden="true"><span class="glyphe">▶</span></span><span class="dock-lib">À la suite</span></a>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="chaleur"><feTurbulence type="fractalNoise" baseFrequency=".02 .06" numOctaves="2" seed="3"><animate attributeName="baseFrequency" dur="7s" values=".02 .06;.026 .09;.02 .06" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="../index.html#phase-4">Gibbeuse croissante</a><span aria-hidden="true"> › </span><span aria-current="page">Clip n° 34</span></nav>
+<article class="fiche-clip" style="--c1:#1e1718;--c2:#191616;--c3:#8e4d36">
+  <div class="fiche-scene">
+    <div class="ecran"><video id="video" controls preload="none" playsinline poster="../_site/miniatures/clip-34.jpg" width="576" height="1024" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_34/Emma_Delune_Officiel_34.mp4" data-voix="v34" aria-label="Clip n° 34 d’Emma Delune"></video></div>
+    <figure class="eclipse">
+      <canvas id="eclipse" width="360" height="360" role="img" aria-label="Éclipse sonore : la lune peinte avec l’image du clip ; l’ombre de la Terre suit le niveau du son, la couronne ses seize bandes"></canvas>
+      <figcaption>Éclipse sonore · <span id="eclipse-etat">lancez le clip</span></figcaption>
+    </figure>
+  </div>
+  <div class="fiche-infos panneau">
+    <p class="sur-titre">Clip n° 34 · Gibbeuse croissante</p>
+    <h1 id="titre-clip" class="titre-cinetique" aria-label="« à porter »"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0" data-g="☾">«</span></span> <span class="mot"><span class="l" style="--i:2" data-g="◓">à</span></span> <span class="mot"><span class="l" style="--i:4" data-g="☽">p</span><span class="l" style="--i:5" data-g="✦">o</span><span class="l" style="--i:6" data-g="●">r</span><span class="l" style="--i:7" data-g="◒">t</span><span class="l" style="--i:8" data-g="◐">e</span><span class="l" style="--i:9" data-g="☾">r</span></span> <span class="mot"><span class="l" style="--i:11" data-g="◓">»</span></span></span></h1>
+    <ul class="puces"><li><span class="puce">⏱ 1:03</span></li><li><span class="puce">▭ 576 × 1024</span></li><li><a class="puce" href="../index.html?famille=teintes-douces#mur">◐ Teintes douces</a></li><li><span class="puce puce-couleur" style="--p:#1e1718">noir #1e1718</span></li><li><span class="puce puce-couleur" style="--p:#191616">noir #191616</span></li><li><span class="puce puce-couleur" style="--p:#8e4d36">carmin #8e4d36</span></li></ul>
+    <p class="fiche-desc">Clip n° 34 d’Emma Delune, 1 min 03 s en 576 × 1024 (vertical). On la voit dans la lumière rouge. Image sombre, contrastée, aux couleurs douces, dominée par le noir et le carmin (famille « Teintes douces »). Son au registre grave, niveau moyen -14 dB. Au premier dixième, les paroles affichées disent « à porter ».</p>
+    <div class="actions fiche-actions"><button type="button" class="bouton bouton-plein" id="clip-jouer">▶ Lire le clip</button><a class="bouton" href="suite.html#n34">▶ Vidéos à la suite depuis ici</a></div>
+  </div>
+</article>
+<section class="sillage-section panneau revele" aria-labelledby="t-sillage">
+  <h2 id="t-sillage" class="titre-section">Le sillage temporel</h2>
+  <p class="intro">Dix instants du clip, pris à intervalles égaux : un clic vous place à cet instant.</p>
+  <ol class="chrono" style="--planche:url('../_site/miniatures/planche-34.jpg')"><li><button type="button" class="chrono-pose" data-t="3.16" style="--k:0" aria-label="Aller à 0:03"><span class="chrono-img"></span><span class="chrono-t">0:03</span></button></li><li><button type="button" class="chrono-pose" data-t="9.48" style="--k:1" aria-label="Aller à 0:09"><span class="chrono-img"></span><span class="chrono-t">0:09</span></button></li><li><button type="button" class="chrono-pose" data-t="15.80" style="--k:2" aria-label="Aller à 0:16"><span class="chrono-img"></span><span class="chrono-t">0:16</span></button></li><li><button type="button" class="chrono-pose" data-t="22.11" style="--k:3" aria-label="Aller à 0:22"><span class="chrono-img"></span><span class="chrono-t">0:22</span></button></li><li><button type="button" class="chrono-pose" data-t="28.43" style="--k:4" aria-label="Aller à 0:28"><span class="chrono-img"></span><span class="chrono-t">0:28</span></button></li><li><button type="button" class="chrono-pose" data-t="34.75" style="--k:5" aria-label="Aller à 0:35"><span class="chrono-img"></span><span class="chrono-t">0:35</span></button></li><li><button type="button" class="chrono-pose" data-t="41.07" style="--k:6" aria-label="Aller à 0:41"><span class="chrono-img"></span><span class="chrono-t">0:41</span></button></li><li><button type="button" class="chrono-pose" data-t="47.39" style="--k:7" aria-label="Aller à 0:47"><span class="chrono-img"></span><span class="chrono-t">0:47</span></button></li><li><button type="button" class="chrono-pose" data-t="53.70" style="--k:8" aria-label="Aller à 0:54"><span class="chrono-img"></span><span class="chrono-t">0:54</span></button></li><li><button type="button" class="chrono-pose" data-t="60.02" style="--k:9" aria-label="Aller à 1:00"><span class="chrono-img"></span><span class="chrono-t">1:00</span></button></li></ol>
+</section>
+<section class="chanson panneau revele" aria-labelledby="t-chanson"><h2 id="t-chanson" class="titre-section">La chanson du clip</h2><div class="pistes"><article class="piste revele" id="m34" data-son="m34" style="--i:0;--c1:#e3a938;--c2:#df7a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h3 class="piste-titre">n° 34 · à porter</h3>
+    <p class="piste-meta"><span class="duree">1:03</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-34.html"><img src="../_site/miniatures/clip-34.jpg" alt="" width="28" height="50" loading="lazy">n° 34 · à porter</a></p>
+    <div class="onde onde-cliquable" data-pics="2234cdfgkdca98hmk79e76eml77ca86955579ikdgjnnfdhciml9gjjki67cjmi7da567acglhdlothgglilhkhxilnljyljjieffceoreluifxkjiiihljewmmmkhqriiiefnk66xkjwkfqljfgmmkemddbgig9gca9kkmklihdgjfkfledkamokmcbcjjjcfb88cbcnoa57ecjjnxsppoovopnppqpqowpqrqqwrntvvqqqrozpppooykqpopnnnkutrrrpqxmstzrqxnnxba9c654654dkiikekj86a54" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 34 · à porter » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 34 · à porter »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:03</span></div>
+    <audio preload="none" data-son="m34" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_34/Emma_Delune_Officiel_34.mp3"></audio>
+  </div>
+</article></div></section>
+<section class="cousins-section panneau revele" aria-labelledby="t-cousins">
+  <h2 id="t-cousins" class="titre-section">Ses lunes voisines</h2>
+  <p class="intro">Les trois clips dont l’empreinte (lumière, couleurs, son, durée) est la plus proche, d’après la <a href="carte.html">carte</a>.</p>
+  <div class="mur cousins-mur"><article class="icone revele" id="i46" data-i="45" style="--c1:#140c16;--c2:#331e20;--c3:#422a2a;--i:0">
+  <a class="icone-fig" href="../pages/clip-46.html" data-sillage="45" aria-label="Voir le clip n° 46 « nous éloigne »"><img src="../_site/miniatures/clip-46.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-46.html">nous éloigne</a></h3>
+  <p class="icone-meta"><span>n° 46</span> · <span>0:59</span> · <span>Teintes douces</span></p>
+</article><article class="icone revele" id="i54" data-i="53" style="--c1:#1d1c23;--c2:#351e1c;--c3:#6d3931;--i:1">
+  <a class="icone-fig" href="../pages/clip-54.html" data-sillage="53" aria-label="Voir le clip n° 54 « demain. »"><img src="../_site/miniatures/clip-54.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-54.html">demain.</a></h3>
+  <p class="icone-meta"><span>n° 54</span> · <span>0:30</span> · <span>Teintes douces</span></p>
+</article><article class="icone revele" id="i52" data-i="51" style="--c1:#251f26;--c2:#181e31;--c3:#a26551;--i:2">
+  <a class="icone-fig" href="../pages/clip-52.html" data-sillage="51" aria-label="Voir le clip n° 52 « semaines. »"><img src="../_site/miniatures/clip-52.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-52.html">semaines.</a></h3>
+  <p class="icone-meta"><span>n° 52</span> · <span>0:48</span> · <span>Teintes douces</span></p>
+</article></div>
+</section>
+<nav class="voisins" aria-label="Clips précédent et suivant"><a class="bouton" href="clip-33.html" rel="prev">← n° 33 · nous éloigne</a><a class="bouton" href="clip-35.html" rel="next">n° 35 · qui a fait déborder →</a></nav>
+</main>
+<footer class="ruban" aria-label="Ruban des lunes : tous les clips"></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+ "id": "88_Emma_Delune_Officiel",
+ "titre": "Sélénophone — les 88 clips d’Emma Delune",
+ "date": "2026-12-21",
+ "palette": "elegance",
+ "medias": 194,
+ "types": [
+  "vidéos",
+  "clips",
+  "audio",
+  "musique",
+  "images"
+ ],
+ "apercu": "_site/apercu.jpg",
+ "curseur": {
+  "forme": "croissant de lune de 30 px dont la phase se remplit avec le niveau du son sous le pointeur, incliné selon la vitesse",
+  "centre": "point cuivre #e0965a de 5 px cerclé de nuit #0c0c0e puis de régolithe #f3efe8, exactement sur le point visé",
+  "couleur": "cuivre lunaire ; sur une affiche, la couleur dominante du clip survolé",
+  "trainee": "poussière de régolithe qui retombe en gravité lunaire (1/6 g) sous le pointeur (canvas, 160 grains max)",
+  "survol": "un satellite en orbite + 4 coins de visée qui se referment sur la carte + télémétrie « ☾ Regarder · titre · durée · niveau »",
+  "clic": "alunissage : anneau de cratère dans le shader + 8 à 14 éclats de régolithe en paraboles lunaires"
+ }
+}

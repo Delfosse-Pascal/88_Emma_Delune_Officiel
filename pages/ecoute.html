@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="ecoute">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La salle d’écoute · Sélénophone</title>
+<meta name="description" content="106 chansons et musiques avec onde et spectre réels.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-ecoute">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Didone</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un clip au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les clips en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+  <a id="btn-suite" class="dock-btn" href="../pages/suite.html" aria-label="Vidéos à la suite"><span class="dock-ico" aria-hidden="true"><span class="glyphe">▶</span></span><span class="dock-lib">À la suite</span></a>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="chaleur"><feTurbulence type="fractalNoise" baseFrequency=".02 .06" numOctaves="2" seed="3"><animate attributeName="baseFrequency" dur="7s" values=".02 .06;.026 .09;.02 .06" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="ecoute">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><span aria-current="page">La salle d’écoute</span></nav>
+<section class="ecoute-tete panneau tete" aria-labelledby="titre-ecoute">
+  <h1 id="titre-ecoute" class="titre-cinetique" aria-label="La salle d’écoute"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0" data-g="☾">L</span><span class="l" style="--i:1" data-g="○">a</span></span> <span class="mot"><span class="l" style="--i:3" data-g="◑">s</span><span class="l" style="--i:4" data-g="☽">a</span><span class="l" style="--i:5" data-g="✦">l</span><span class="l" style="--i:6" data-g="●">l</span><span class="l" style="--i:7" data-g="◒">e</span></span> <span class="mot"><span class="l" style="--i:9" data-g="☾">d</span><span class="l" style="--i:10" data-g="○">’</span><span class="l" style="--i:11" data-g="◓">é</span><span class="l" style="--i:12" data-g="◑">c</span><span class="l" style="--i:13" data-g="☽">o</span><span class="l" style="--i:14" data-g="✦">u</span><span class="l" style="--i:15" data-g="●">t</span><span class="l" style="--i:16" data-g="◒">e</span></span></span></h1>
+  <p class="intro">106 morceaux (3 h 13 min) : les 88 chansons des clips, puis les morceaux d’Emma Delune et la musique de la station.
+  Chaque disque est une <strong>fleur spectrale</strong> : seize pétales dont la longueur suit les seize bandes de fréquence mesurées sur le morceau.
+  L’onde est calculée sur le vrai son ; un clic dessus vous place dans le morceau. Pendant la lecture, la lumière du fond vibre sur le spectre.
+  Pour écouter en naviguant : <button type="button" class="bouton" id="btn-musique-page">♫ Lecteur en fenêtre</button></p>
+</section>
+<section class="pistes"><article class="piste revele" id="m1" data-son="m1" style="--i:0;--c1:#a9b443;--c2:#d3726b">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 01 · C&#x27;est pas</h2>
+    <p class="piste-meta"><span class="duree">0:44</span> · 0,7 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-01.html"><img src="../_site/miniatures/clip-01.jpg" alt="" width="28" height="50" loading="lazy">n° 1 · C&#x27;est pas</a></p>
+    <div class="onde onde-cliquable" data-pics="168cbc58bc588835ceb99g95eb6477fd76ef9c8966fbg9bd85cb9444blgjojkjbe778dkmhkihjcijffnijgigmhkefhfkhiljlmnnojkwunokpvmuqlrmyolnmqtnznkknznlqlvirtklnwtmoimle9583a10" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 01 · C&#x27;est pas » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 01 · C&#x27;est pas »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:44</span></div>
+    <audio preload="none" data-son="m1" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_01/Emma_Delune_Officiel_01.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m2" data-son="m2" style="--i:1;--c1:#f8a34c;--c2:#e47e77">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 02 · encore plus bas</h2>
+    <p class="piste-meta"><span class="duree">0:39</span> · 0,6 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-02.html"><img src="../_site/miniatures/clip-02.jpg" alt="" width="28" height="50" loading="lazy">n° 2 · encore plus bas</a></p>
+    <div class="onde onde-cliquable" data-pics="lmjnwqyrvtpxqusmyqwrnwmurlxovnmwlvqqwpxqqwnxqqypxoqvoxlqvmylpsoxmsunwkrsjxnusozgjjjxfuqhxjvoiyewmkylwnmwexkivewnmvlwipuhxirvqymssgyirrmxisrjxfsrmyktpkxltqnylusl" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 02 · encore plus bas » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 02 · encore plus bas »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:39</span></div>
+    <audio preload="none" data-son="m2" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_02/Emma_Delune_Officiel_02.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m3" data-son="m3" style="--i:2;--c1:#fa9e84;--c2:#b8a02f">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 03 · détruit.</h2>
+    <p class="piste-meta"><span class="duree">0:21</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-03.html"><img src="../_site/miniatures/clip-03.jpg" alt="" width="28" height="50" loading="lazy">n° 3 · détruit.</a></p>
+    <div class="onde onde-cliquable" data-pics="7dfe7d6sokklwijnrr7fetnefduqlikwdfbpskmmumljjwkkkqr6mrwl88gwdffiwnkhqpceevkfomzrsmstlklvkcmoxddeku8gerrlifvlj9axklmqrloqwojjmwdfpru7ffrodgdtplkfwhgdorewlunnonwe" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 03 · détruit. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 03 · détruit. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:21</span></div>
+    <audio preload="none" data-son="m3" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_03/Emma_Delune_Officiel_03.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m4" data-son="m4" style="--i:3;--c1:#a9b442;--c2:#d3726b">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 04 · c&#x27;est pas un défaut,</h2>
+    <p class="piste-meta"><span class="duree">0:43</span> · 0,7 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-04.html"><img src="../_site/miniatures/clip-04.jpg" alt="" width="28" height="50" loading="lazy">n° 4 · c&#x27;est pas un défaut,</a></p>
+    <div class="onde onde-cliquable" data-pics="195dc85baa687835eda8ag85eb4477fc67ef7d8866fcf8ad75cb9444blfjojkjaf768cjmijjgkbhjfenhjfihlgmdcifjgkkgogonolimzqnlnunlykoltwknmnumuujlmutllpjulwkklmznmmlmjd292491" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 04 · c&#x27;est pas un défaut, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 04 · c&#x27;est pas un défaut, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:43</span></div>
+    <audio preload="none" data-son="m4" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_04/Emma_Delune_Officiel_04.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m5" data-son="m5" style="--i:4;--c1:#62cb81;--c2:#b09822">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 05 · En robe blanche sur un fond bleu</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-05.html"><img src="../_site/miniatures/clip-05.jpg" alt="" width="28" height="50" loading="lazy">n° 5 · En robe blanche sur un fond bleu</a></p>
+    <div class="onde onde-cliquable" data-pics="17qspnrlj86hvnofkfa879oypprn9768oqmunh869knspjfc96bnppjjeb8amrqspli86biumnsmogntmujkrtgftqwprslrflrnxupqudemtrnquzxjitozmfknxptentqqqpfhunrymdhhe78fremei74nhf92" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 05 · En robe blanche sur un fond bleu » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 05 · En robe blanche sur un fond bleu »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m5" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_05/Emma_Delune_Officiel_05.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m6" data-son="m6" style="--i:5;--c1:#91c25a;--c2:#af9721">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 06 · même quand tout</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-06.html"><img src="../_site/miniatures/clip-06.jpg" alt="" width="28" height="50" loading="lazy">n° 6 · même quand tout</a></p>
+    <div class="onde onde-cliquable" data-pics="bkrkikebjjhjghacjtqsljdinsjmpgacdmjoiqfcorlpmlcajopoondljjjcomb8doqonukjmomplrmonmnjorklgkcmjkbmrnkonuoigedmulofmosrlsrqqioonnlkkowqnuvzuyqvqtmqmoikgheeca875431" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 06 · même quand tout » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 06 · même quand tout »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m6" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_06/Emma_Delune_Officiel_06.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m7" data-son="m7" style="--i:6;--c1:#f49f4b;--c2:#e07b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 07 · elle aime ou elle</h2>
+    <p class="piste-meta"><span class="duree">0:22</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-07.html"><img src="../_site/miniatures/clip-07.jpg" alt="" width="28" height="50" loading="lazy">n° 7 · elle aime ou elle</a></p>
+    <div class="onde onde-cliquable" data-pics="6bfic9f7zmkihghkhea8ggegicouc8eggfd9dgagovdhesqjigf9fd6c68ihe8kgxjdeegghcdcbefxkpshzlllrsnnqokhgffaifotd8dbgkd9geffkxonptrkjprrlrokigfedbigxkfic9diejdjgexmqsgxd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 07 · elle aime ou elle » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 07 · elle aime ou elle »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:22</span></div>
+    <audio preload="none" data-son="m7" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_07/Emma_Delune_Officiel_07.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m8" data-son="m8" style="--i:7;--c1:#c5b84e;--c2:#db7f78">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 08 · et toi t&#x27;as même</h2>
+    <p class="piste-meta"><span class="duree">0:30</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-08.html"><img src="../_site/miniatures/clip-08.jpg" alt="" width="28" height="50" loading="lazy">n° 8 · et toi t&#x27;as même</a></p>
+    <div class="onde onde-cliquable" data-pics="dfmmkoipwvfmkijzooslnuoglliqxlnsmovslnkmnxlqtnpwnihijmqonmkfwnlnmmqrmpmkmwkooinuplnmlovlnqmnvqonknquuoorpwonomnprmlnnlxlnpmpsoklmmnxpkojltqnoponwolnknvovnlwntul" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 08 · et toi t&#x27;as même » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 08 · et toi t&#x27;as même »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:30</span></div>
+    <audio preload="none" data-son="m8" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_08/Emma_Delune_Officiel_08.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m9" data-son="m9" style="--i:8;--c1:#d8af47;--c2:#da7e77">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 09 · je le sais,</h2>
+    <p class="piste-meta"><span class="duree">0:28</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-09.html"><img src="../_site/miniatures/clip-09.jpg" alt="" width="28" height="50" loading="lazy">n° 9 · je le sais,</a></p>
+    <div class="onde onde-cliquable" data-pics="00qsjosvmormsuupqqmryqorooqyrpsinqxjqslntyxsytyvszqrnjvssrqqryrstnssypstoswwqsroqwroqomozrqspqrzswtoztwrttrpturrrrqxsqsoopyqssoquzsqsosuvnqqmswuqqrqsztxtrxsztxu" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 09 · je le sais, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 09 · je le sais, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:28</span></div>
+    <audio preload="none" data-son="m9" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_09/Emma_Delune_Officiel_09.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m10" data-son="m10" style="--i:9;--c1:#97c45c;--c2:#b19929">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 10 · même quand tout</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-10.html"><img src="../_site/miniatures/clip-10.jpg" alt="" width="28" height="50" loading="lazy">n° 10 · même quand tout</a></p>
+    <div class="onde onde-cliquable" data-pics="cjqjikhejihigidfkrpqkifkopimogdfemimingfookolkedknommmeljlkepkcbglonlskkmojokonlmmkjnqjjgleogkemokkmltmijffoonldnoqlmqonmjoklmjjirrohzsyswouotjrlogkeibeaa774421" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 10 · même quand tout » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 10 · même quand tout »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m10" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_10/Emma_Delune_Officiel_10.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m11" data-son="m11" style="--i:0;--c1:#9cbd56;--c2:#27ac9e">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 11 · tout trop fort.</h2>
+    <p class="piste-meta"><span class="duree">0:37</span> · 0,6 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-11.html"><img src="../_site/miniatures/clip-11.jpg" alt="" width="28" height="50" loading="lazy">n° 11 · tout trop fort.</a></p>
+    <div class="onde onde-cliquable" data-pics="18adfhc8cfdd9bbc588kgfddija9ifa77aaigb9fhjafde99akbleehhb9efg8766cnllmrnnnghhaadclpokklklihlmihoollilmkolmifkkjmjnlmokooprqoqzyssqruzpszooomupkljjjjehf998785321" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 11 · tout trop fort. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 11 · tout trop fort. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:37</span></div>
+    <audio preload="none" data-son="m11" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_11/Emma_Delune_Officiel_11.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m12" data-son="m12" style="--i:1;--c1:#f39f4c;--c2:#df7b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 12 · elle aime ou elle</h2>
+    <p class="piste-meta"><span class="duree">0:22</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-12.html"><img src="../_site/miniatures/clip-12.jpg" alt="" width="28" height="50" loading="lazy">n° 12 · elle aime ou elle</a></p>
+    <div class="onde onde-cliquable" data-pics="67bgjdaf8zmlihghkiea8ggfgicpuc8fggfd9dgagovdhetqjigf9gd7c68ihe9kgykdeegghddcbefxkqsizmmlrsnnrpkhgffaifoud8dbgkd9gffglxonpurkkprslrpkigffdcigykfic9eifjejgexnqtgv" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 12 · elle aime ou elle » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 12 · elle aime ou elle »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:22</span></div>
+    <audio preload="none" data-son="m12" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_12/Emma_Delune_Officiel_12.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m13" data-son="m13" style="--i:2;--c1:#fd9e66;--c2:#a5a633">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 13 · VERSEAU.</h2>
+    <p class="piste-meta"><span class="duree">0:14</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-13.html"><img src="../_site/miniatures/clip-13.jpg" alt="" width="28" height="50" loading="lazy">n° 13 · VERSEAU.</a></p>
+    <div class="onde onde-cliquable" data-pics="46awrlmlmmlllkkkjozlhmlmiifbklgadhggc9b9a7usmonnmnnlkkjhkzmdkfcbfiec7hgd8fijjhecgpykljkkkkjjkihhvtcfffe8bjjddhjgihhcegc7hzi6degh9hhfgg9nteeefcbcbeeffdd98ddagc54" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 13 · VERSEAU. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 13 · VERSEAU. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:14</span></div>
+    <audio preload="none" data-son="m13" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_13/Emma_Delune_Officiel_13.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m14" data-son="m14" style="--i:3;--c1:#f6ad4d;--c2:#e9837c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 14 · Elle est scorpion</h2>
+    <p class="piste-meta"><span class="duree">0:17</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-14.html"><img src="../_site/miniatures/clip-14.jpg" alt="" width="28" height="50" loading="lazy">n° 14 · Elle est scorpion</a></p>
+    <div class="onde onde-cliquable" data-pics="fhihdjihnrifgcfeiddihgzmijhitljhfgtha9afqkjhfkqlllhjsgejjnqighhmpgiffmrjigltrgilmrqihhgmmhhefonlmjfrnggiiqlhrlkqliskesoiihktkhjjkskegdfqkklfdrklnibukhikmsihjloo" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 14 · Elle est scorpion » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 14 · Elle est scorpion »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:17</span></div>
+    <audio preload="none" data-son="m14" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_14/Emma_Delune_Officiel_14.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m15" data-son="m15" style="--i:4;--c1:#f9a454;--c2:#e48079">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 15 · la regarde.</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-15.html"><img src="../_site/miniatures/clip-15.jpg" alt="" width="28" height="50" loading="lazy">n° 15 · la regarde.</a></p>
+    <div class="onde onde-cliquable" data-pics="g9emmyrqtlmfkikjjg69effljurpsgxtlklwrkttvsnrrutqrjqrnljttqssuvdjlntnooss7nmntof5js7voqvqrqtvjmdjwuruuxiihmwqqnlyhlkmwhpuuxwsstwnnplzlmlmurqrpyllgkwrqqlzllgiwnqr" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 15 · la regarde. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 15 · la regarde. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m15" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_15/Emma_Delune_Officiel_15.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m16" data-son="m16" style="--i:5;--c1:#f7a541;--c2:#e77d75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 16 · qui a fait déborder</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-16.html"><img src="../_site/miniatures/clip-16.jpg" alt="" width="28" height="50" loading="lazy">n° 16 · qui a fait déborder</a></p>
+    <div class="onde onde-cliquable" data-pics="59dcjklmntsrsonnmmnymmosqqoonmjnlnojwrqrprqnqquwnmsutxvsrqppsssqurrqqpnnnnyqnpsqqponmkmlnojvqsssrqmomuvmmruuwvsrqtvqprrziedbae8999accjgj999f778hhcajb9887c776531" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 16 · qui a fait déborder » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 16 · qui a fait déborder »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m16" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_16/Emma_Delune_Officiel_16.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m17" data-son="m17" style="--i:6;--c1:#cfb532;--c2:#e17a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 17 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="aloehdckfgfeagqpnichnnhndadjgniibnojniacknlkkgiigena7imnlrijnknnlmklklphihelfhgpkklqoffcjqmignqloqongplljjjtojzwwzsyxsytywrynywqwoyxszsxytzsxyqxqwyowswyqvsuvqyu" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 17 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 17 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m17" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_17/Emma_Delune_Officiel_17.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m18" data-son="m18" style="--i:7;--c1:#faa279;--c2:#aea634">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 18 · sent de trop.</h2>
+    <p class="piste-meta"><span class="duree">0:29</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-18.html"><img src="../_site/miniatures/clip-18.jpg" alt="" width="28" height="50" loading="lazy">n° 18 · sent de trop.</a></p>
+    <div class="onde onde-cliquable" data-pics="ccnikjgspnjkkkrnmmihgmfgedudgi433hkaffmbj9acqxwvvrsuqpmjliiieidwxwxwuwqqnnkfhhmkjsxyvxtvwttomlljkhjaueifkifsjjkqnifvhiszzzyvuwspnnkjijighxyxxwxwstsrpnmhiggswyyu" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 18 · sent de trop. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 18 · sent de trop. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:29</span></div>
+    <audio preload="none" data-son="m18" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_18/Emma_Delune_Officiel_18.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m19" data-son="m19" style="--i:8;--c1:#d8af2e;--c2:#2ab48b">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 19 · Fina</h2>
+    <p class="piste-meta"><span class="duree">0:10</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-19.html"><img src="../_site/miniatures/clip-19.jpg" alt="" width="28" height="50" loading="lazy">n° 19 · Fina</a></p>
+    <div class="onde onde-cliquable" data-pics="02djia1kxoa98876766bcda8b6322af3112a3111ajg666ihiigfdcccgklkkjb655456633mxqkjjikhjd7876579433455344a976656544444555dhcc7adkmkjkhf748a783fzrgec9866665554a9323380" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 19 · Fina » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 19 · Fina »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:10</span></div>
+    <audio preload="none" data-son="m19" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_19/Emma_Delune_Officiel_91.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m20" data-son="m20" style="--i:9;--c1:#efa73f;--c2:#e37c75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 20 · Deux mains serrées</h2>
+    <p class="piste-meta"><span class="duree">0:27</span> · 0,4 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-20.html"><img src="../_site/miniatures/clip-20.jpg" alt="" width="28" height="50" loading="lazy">n° 20 · Deux mains serrées</a></p>
+    <div class="onde onde-cliquable" data-pics="fdelcijcmeedjdhmnjmeabchkhibfc979b6ffmnb548fciiiqwrpoonnwmnonooppoopmyoorppprwmostxqooqrqutooponozlkrnoonmnmkjzppqrporwmostxrpusmmvn999c65545654dijghjehld86b444" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 20 · Deux mains serrées » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 20 · Deux mains serrées »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:27</span></div>
+    <audio preload="none" data-son="m20" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_20/Emma_Delune_Officiel_20.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m21" data-son="m21" style="--i:0;--c1:#ceb330;--c2:#e07871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 21 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-21.html"><img src="../_site/miniatures/clip-21.jpg" alt="" width="28" height="50" loading="lazy">n° 21 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="akoehdckfgfeagqpmichnnhndadjgniibmojniacknlkkgiigdoa7imnmriimknmmnklkloihgfkfhepkklppffcirljfnqmnqongqkljjitpkyuyzsxvvytyttxoxurwoywuzsxwuzrywrynywrwpywsvoxusyq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 21 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 21 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m21" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_21/Emma_Delune_Officiel_21.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m22" data-son="m22" style="--i:1;--c1:#eba446;--c2:#de7b75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 22 · je suis le fantôme</h2>
+    <p class="piste-meta"><span class="duree">0:13</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-22.html"><img src="../_site/miniatures/clip-22.jpg" alt="" width="28" height="50" loading="lazy">n° 22 · je suis le fantôme</a></p>
+    <div class="onde onde-cliquable" data-pics="nkkjtoqignvuooqpqpqoqppppooponkjjjjmywmggjeikklihicqytpqqqpqopqnmmlllklhjnppqqxwnkmnprwtszqklqwunorqrrrprrqqrqpppmllhgekzuofelfgjiikjjioyumkmporoknlnnnrnklmifda" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 22 · je suis le fantôme » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 22 · je suis le fantôme »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:13</span></div>
+    <audio preload="none" data-son="m22" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_22/Emma_Delune_Officiel_22.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m23" data-son="m23" style="--i:2;--c1:#f6a145;--c2:#e47b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 23 · qui a fait déborder</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-23.html"><img src="../_site/miniatures/clip-23.jpg" alt="" width="28" height="50" loading="lazy">n° 23 · qui a fait déborder</a></p>
+    <div class="onde onde-cliquable" data-pics="266gbegihdvroonmlllltnlmmmllmnmmmmnnlnummmonnmmkzlkkppoynnnmmoonlurmlmmmlklrvihonlllmkljmkijhznnnnoommlwpljpqpxpommwoljlrs98896d65443365444dhiffggibaljb775c4443" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 23 · qui a fait déborder » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 23 · qui a fait déborder »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m23" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_23/Emma_Delune_Officiel_23.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m24" data-son="m24" style="--i:3;--c1:#babe4d;--c2:#df7e77">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 24 · je dors avec ton</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-24.html"><img src="../_site/miniatures/clip-24.jpg" alt="" width="28" height="50" loading="lazy">n° 24 · je dors avec ton</a></p>
+    <div class="onde onde-cliquable" data-pics="ehnjvpnljjiidennxnomohnomllvrnjnimginktrmnlhjjlljmxqjkfegmkilvqqnpomnmnorqklillgijlirjjokimilpkqohhkoklhlllpkigjjjjkklxttttspzmpnupnnomtxswxrwstutqrzqpoj71bhgd5" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 24 · je dors avec ton » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 24 · je dors avec ton »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m24" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_24/Emma_Delune_Officiel_24.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m25" data-son="m25" style="--i:4;--c1:#faa37c;--c2:#afa738">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 25 · Le visage fêlé d&#x27;or, en noir et blanc</h2>
+    <p class="piste-meta"><span class="duree">0:27</span> · 0,4 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-25.html"><img src="../_site/miniatures/clip-25.jpg" alt="" width="28" height="50" loading="lazy">n° 25 · Le visage fêlé d&#x27;or, en noir et blanc</a></p>
+    <div class="onde onde-cliquable" data-pics="lokqzkoqpedthmdvojtxmmujlfurmrvnozrmruejhthhrsnpznsnuiighgivmjnujitpgcxgl5xkhqugfunmmwlknsikujijufhivjfqlicwdklsmmrnlmrokkslotmicwii6vmipojmujnjuhmkpiksjiit9ffs" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 25 · Le visage fêlé d&#x27;or, en noir et blanc » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 25 · Le visage fêlé d&#x27;or, en noir et blanc »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:27</span></div>
+    <audio preload="none" data-son="m25" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_25/Emma_Delune_Officiel_25.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m26" data-son="m26" style="--i:5;--c1:#fb9c5b;--c2:#9da641">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 26 · Alors j&#x27;ai souri</h2>
+    <p class="piste-meta"><span class="duree">1:01</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-26.html"><img src="../_site/miniatures/clip-26.jpg" alt="" width="28" height="50" loading="lazy">n° 26 · Alors j&#x27;ai souri</a></p>
+    <div class="onde onde-cliquable" data-pics="orynmxhgefexhjuifveaud6uddvddvjhvjduikuffud9ud9searegslluijrjktjntdbtd7seftiltijtfgrejtehs9ds8budckgfc5lljjsqivjltgnuchrmjvmntkntiqtlhsgnubkthirjiumnremrdjpwssdkqdipgjnkdhkgdd9eig7ic78abeddklrxjsmpoqljmeqyqusosqmqslqwmsrpptmtxorworunstkkrkkumrtnqtmqxnpzvruopwhhwnkxrqtomwoqzsrxsnwnoxogwjfxcea3fc9ffg7" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 26 · Alors j&#x27;ai souri » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 26 · Alors j&#x27;ai souri »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:01</span></div>
+    <audio preload="none" data-son="m26" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_26/Emma_Delune_Officiel_26.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m27" data-son="m27" style="--i:6;--c1:#f9a06d;--c2:#a5a63e">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 27 · j&#x27;ai tout donné.</h2>
+    <p class="piste-meta"><span class="duree">0:48</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-27.html"><img src="../_site/miniatures/clip-27.jpg" alt="" width="28" height="50" loading="lazy">n° 27 · j&#x27;ai tout donné.</a></p>
+    <div class="onde onde-cliquable" data-pics="ohkvwmltoilnskvoxmgkxwkkwkehwouxxutwsyqwjyozgwmxnxsynwtuskxnwjwfwkxrligjjdrsuqlwnynyrwlzoxiwqzfggkopvsukypymxpxkwmxowuxpsutsmxowcymifqmgeiiigdjgcdjmlkllkkjkjimd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 27 · j&#x27;ai tout donné. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 27 · j&#x27;ai tout donné. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:48</span></div>
+    <audio preload="none" data-son="m27" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_27/Emma_Delune_Officiel_27.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m28" data-son="m28" style="--i:7;--c1:#f6a145;--c2:#e47b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 28 · qui a fait déborder</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-28.html"><img src="../_site/miniatures/clip-28.jpg" alt="" width="28" height="50" loading="lazy">n° 28 · qui a fait déborder</a></p>
+    <div class="onde onde-cliquable" data-pics="266gbeghgcuroommlllktnllmllllnmmmlmnkotmlmonmmmkzlkkpppxnmnmmoonlvqmlmmmlklstigomlllmkkjlkhjkxnnnmonmlkwnkjpqpxoommwnkkkto99886c65443365444efifffgiacli986894443" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 28 · qui a fait déborder » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 28 · qui a fait déborder »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m28" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_28/Emma_Delune_Officiel_28.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m29" data-son="m29" style="--i:8;--c1:#cfb432;--c2:#e17a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 29 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-29.html"><img src="../_site/miniatures/clip-29.jpg" alt="" width="28" height="50" loading="lazy">n° 29 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="bknfhcbkeggcaiopmhcjnlimcadjgnjhcnnjliaekmlljhgiffm98jmnlqhjminnllkmjloghicmegiojllrmefcjpnhhmqkopomgplljjktoizxuyrxyqysxwpxoxwovqxysytvysytvyoxrtynwttyputrvqyt" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 29 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 29 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m29" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_29/Emma_Delune_Officiel_29.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m30" data-son="m30" style="--i:9;--c1:#f98c74;--c2:#b39301">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 30 · à l&#x27;absence.</h2>
+    <p class="piste-meta"><span class="duree">0:25</span> · 0,4 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-30.html"><img src="../_site/miniatures/clip-30.jpg" alt="" width="28" height="50" loading="lazy">n° 30 · à l&#x27;absence.</a></p>
+    <div class="onde onde-cliquable" data-pics="ggg7abfosdfifgdom9ce98bf6f987yjijhgdhuaafcdfccdgddvnllkigethdeebcgd78genpb95dcalocfa6cfca99cbzmjgfgddtdcbafech9ddduponmlihtleddiecfg8adlvjihgifmsdcbcbdff9ccay83" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 30 · à l&#x27;absence. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 30 · à l&#x27;absence. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:25</span></div>
+    <audio preload="none" data-son="m30" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_30/Emma_Delune_Officiel_30.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m31" data-son="m31" style="--i:0;--c1:#cfb432;--c2:#e17a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 31 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-31.html"><img src="../_site/miniatures/clip-31.jpg" alt="" width="28" height="50" loading="lazy">n° 31 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="bknfhcbkeggcaioqmhcjnlimcadjgnjhcnnjliaekmlljhgiffm97jmnlqijninnllkmjkoghicmegiojllrmefcjpnhhmqkopomgplljjktoizxuyrxyqytxxpxnxxovqxyrytuyrztvyoxrtynwttyputrwqyt" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 31 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 31 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m31" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_31/Emma_Delune_Officiel_31.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m32" data-son="m32" style="--i:1;--c1:#d3b32d;--c2:#e27972">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 32 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-32.html"><img src="../_site/miniatures/clip-32.jpg" alt="" width="28" height="50" loading="lazy">n° 32 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="aknehcbkefgcaiopmgcinlimcacjfnigcnnjli9ekmkljhgiegm97jmmlqhjminnklkljlofhicmdginillrlefckomghmqjoonlholliiksngzxuyrxypytwxoxowwnvrwyryutxrzutyoxssxnwurxouupvqxs" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 32 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 32 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m32" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_32/Emma_Delune_Officiel_32.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m33" data-son="m33" style="--i:2;--c1:#ceb330;--c2:#e07871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 33 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-33.html"><img src="../_site/miniatures/clip-33.jpg" alt="" width="28" height="50" loading="lazy">n° 33 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="akoehdckegfdahppmhcinnhndadjgniibnojmiacknlkkgiifena7imnlriimknnlmklklohhgelfhfpkklqoffciqmifnqlnqongpkljjjtojyvxzrxwtytyusynyvqwoyxtysxxtzryxqxoxxpwqwxruqvvryq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 33 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 33 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m33" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_33/Emma_Delune_Officiel_33.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m34" data-son="m34" style="--i:3;--c1:#e3a938;--c2:#df7a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 34 · à porter</h2>
+    <p class="piste-meta"><span class="duree">1:03</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-34.html"><img src="../_site/miniatures/clip-34.jpg" alt="" width="28" height="50" loading="lazy">n° 34 · à porter</a></p>
+    <div class="onde onde-cliquable" data-pics="2234cdfgkdca98hmk79e76eml77ca86955579ikdgjnnfdhciml9gjjki67cjmi7da567acglhdlothgglilhkhxilnljyljjieffceoreluifxkjiiihljewmmmkhqriiiefnk66xkjwkfqljfgmmkemddbgig9gca9kkmklihdgjfkfledkamokmcbcjjjcfb88cbcnoa57ecjjnxsppoovopnppqpqowpqrqqwrntvvqqqrozpppooykqpopnnnkutrrrpqxmstzrqxnnxba9c654654dkiikekj86a54" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 34 · à porter » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 34 · à porter »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:03</span></div>
+    <audio preload="none" data-son="m34" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_34/Emma_Delune_Officiel_34.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m35" data-son="m35" style="--i:4;--c1:#f6a145;--c2:#e47b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 35 · qui a fait déborder</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-35.html"><img src="../_site/miniatures/clip-35.jpg" alt="" width="28" height="50" loading="lazy">n° 35 · qui a fait déborder</a></p>
+    <div class="onde onde-cliquable" data-pics="266gbeghgcuroommlllktnllmllllnmmmlmnkotmlmonmmmkzlkkpppxnmnmmoonlvqmlmmmlklstigomlllmkkjlkhjkxnnnmonmlkwnkjpqpxoommwnkkkto99886c65443365444efifffgiacli986894443" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 35 · qui a fait déborder » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 35 · qui a fait déborder »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m35" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_35/Emma_Delune_Officiel_35.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m36" data-son="m36" style="--i:5;--c1:#ceb330;--c2:#e07871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 36 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-36.html"><img src="../_site/miniatures/clip-36.jpg" alt="" width="28" height="50" loading="lazy">n° 36 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="akoehdckegfdahppmhcinnhndadjgniibnojmiacknlkkgiifena7imnlriimknnlmklklohhgelfhfpkklqoffciqmifnqlnqongpkljjjtojyvxzrxwtytyusynyvqwoyxtysxxtzryxqxoxxpwqwxruqvvryq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 36 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 36 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m36" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_36/Emma_Delune_Officiel_36.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m37" data-son="m37" style="--i:6;--c1:#cfb432;--c2:#e17a73">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 37 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-37.html"><img src="../_site/miniatures/clip-37.jpg" alt="" width="28" height="50" loading="lazy">n° 37 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="bknfhcbkeggcaiopmhcjnmimcadjgnjhcnnjliaekmlljhgiffm97jmnlqhjninnllkmjloghicmegiojllrmefcjpnhhmqkopomgolljjktoizxuyrxyqytxwpxnxwovqxyrytvxrytvyoxrtynwttyputrvqys" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 37 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 37 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m37" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_37/Emma_Delune_Officiel_37.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m38" data-son="m38" style="--i:7;--c1:#c7b431;--c2:#de7770">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 38 · Au sommet d&#x27;un fjord</h2>
+    <p class="piste-meta"><span class="duree">1:10</span> · 1,1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-38.html"><img src="../_site/miniatures/clip-38.jpg" alt="" width="28" height="50" loading="lazy">n° 38 · Au sommet d&#x27;un fjord</a></p>
+    <div class="onde onde-cliquable" data-pics="i4h44ih46g9h54ih332ih33ijn85ii46v4g22geo9937116cjnpbgkhfdkjffiggeddfoononiifelnomdmnjdcdfflijmcogefoomgnligddjinnnijnchlikkgconeab8mjollmsjkjmnlimkoknjmjkjillphjgglehnfkdgmnlfllkmtkihhfeiqllmhdnlopkknpnmnjinlkkljiihlromkmyrzttyswtsyqrytysqxotvnxrpxourpxrtwsytsypuwrzsrypwqpxnqumumjskmmgmgfgbda7965421" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 38 · Au sommet d&#x27;un fjord » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 38 · Au sommet d&#x27;un fjord »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:10</span></div>
+    <audio preload="none" data-son="m38" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_38/Emma_Delune_Officiel_38.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m39" data-son="m39" style="--i:8;--c1:#a2c465;--c2:#d6865a">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 39 · Contre un mur ocre, en plein soleil</h2>
+    <p class="piste-meta"><span class="duree">0:56</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="qrueiqrrrkfccglmgftqqrortwwvxvurtppxsqtqqvuxpsspxpqtustvvuuupwrnprqruwpwtorspnuvxysjpqksupimjqwvporonrtuustuyvvwwuwsoyvvtxwtywswurvywuwuuzxtuxutvwvwusyxutxuszyq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 39 · Contre un mur ocre, en plein soleil » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 39 · Contre un mur ocre, en plein soleil »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:56</span></div>
+    <audio preload="none" data-son="m39" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_39/Emma_Delune_Officiel_39.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m40" data-son="m40" style="--i:9;--c1:#d3b32d;--c2:#e27972">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 40 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-40.html"><img src="../_site/miniatures/clip-40.jpg" alt="" width="28" height="50" loading="lazy">n° 40 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="aknehcbkefgcaioplgcjmlilcacjfnigcnnjli9ejmkljggiegm97jmmlqhjminnklkljkofhicmdginillrlefckomghmpjoonlhokliiksngzxuyrxypytwxoxowwnvrwyryutyryutxoxssxnwurxpuupwqys" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 40 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 40 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m40" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_40/Emma_Delune_Officiel_40.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m41" data-son="m41" style="--i:0;--c1:#f1aa40;--c2:#e77f77">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 41 · j&#x27;ai confondu</h2>
+    <p class="piste-meta"><span class="duree">1:02</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-41.html"><img src="../_site/miniatures/clip-41.jpg" alt="" width="28" height="50" loading="lazy">n° 41 · j&#x27;ai confondu</a></p>
+    <div class="onde onde-cliquable" data-pics="adcgcggfditrftsksqjtogsqevnhspkvljwmkxmdwnewlkwqnyniyljykhxrpypoyqozqsxpqyoryotynsynqzorxoswprwstxruxruwrsrjijginhfjgbeiffjfmjjeigmjiihellhdffjijiejmmmllwrpxrqwqpxoqyqrysqxqrypszppypqyoqyoqzrtyqtzrsxosxorxqsxorxquxqtxstwrturtvpswpsuostouwrwvrwtrwsrwsrwrrwtrwssxssxssxttxqtyqrxpqyqryqsyqszrtxrtyquole8" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 41 · j&#x27;ai confondu » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 41 · j&#x27;ai confondu »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:02</span></div>
+    <audio preload="none" data-son="m41" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_41/Emma_Delune_Officiel_41.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m42" data-son="m42" style="--i:1;--c1:#fe9979;--c2:#b49f2e">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 42 · RIEN POUR ELLE</h2>
+    <p class="piste-meta"><span class="duree">0:50</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-42.html"><img src="../_site/miniatures/clip-42.jpg" alt="" width="28" height="50" loading="lazy">n° 42 · RIEN POUR ELLE</a></p>
+    <div class="onde onde-cliquable" data-pics="edbuntqqhsgwlsewptmunqsseqivlsfsqztvnrpsfqivktfuouswnsptgriunsistustg8gfge1sfrhthqgunuqwgreshrdeeehslunves6smsfrgrfsntlwerdrnsesgrtrmsmkaghritidafismtnwfqfeeeec" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 42 · RIEN POUR ELLE » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 42 · RIEN POUR ELLE »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:50</span></div>
+    <audio preload="none" data-son="m42" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_42/Emma_Delune_Officiel_42.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m43" data-son="m43" style="--i:2;--c1:#73ca75;--c2:#b19823">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 43 · quelqu&#x27;un de</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-43.html"><img src="../_site/miniatures/clip-43.jpg" alt="" width="28" height="50" loading="lazy">n° 43 · quelqu&#x27;un de</a></p>
+    <div class="onde onde-cliquable" data-pics="18srpprnmcaltnpinjcdcdpxpqupdbaaopouokcaeootqligdadppsmlhfdeosruqpkc9emtoosmpjoqnunnssjkspvqrtnrinrnvwrstgkmtsqrvzvmlspxmklpurriqrsqrniktprwmgjkgbbjsgqfm96sjjd4" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 43 · quelqu&#x27;un de » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 43 · quelqu&#x27;un de »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m43" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_43/Emma_Delune_Officiel_43.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m44" data-son="m44" style="--i:3;--c1:#fda849;--c2:#eb8179">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 44 · qui a fait déborder</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-44.html"><img src="../_site/miniatures/clip-44.jpg" alt="" width="28" height="50" loading="lazy">n° 44 · qui a fait déborder</a></p>
+    <div class="onde onde-cliquable" data-pics="5c8idginmhunnlklmlljtmlmkkllkmmmlllmkqqnonnnlomozlllnmqvnnlkllmmmynllnmmlllwqkjomklllmkljjjkqsnnmmomlklxkkkpoqwmmmnxlklmwkcbcdae888667d9878olkkmkpkenrmac9f67764" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 44 · qui a fait déborder » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 44 · qui a fait déborder »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m44" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_44/Emma_Delune_Officiel_44.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m45" data-son="m45" style="--i:4;--c1:#b5bb40;--c2:#14b391">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 45 · même quand tout</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-45.html"><img src="../_site/miniatures/clip-45.jpg" alt="" width="28" height="50" loading="lazy">n° 45 · même quand tout</a></p>
+    <div class="onde onde-cliquable" data-pics="akpdghc9hiffffacmnpngfckmocnjbacflfmhjbfpninhe9einnkkhfjgidgna77mlmlriijmllkojmkjlhloiifialgiaknkjmkslegccnomkbmmpllqnnlfpkjlijhqqnhzsztzqysznzsypwqymypwowoyrxr" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 45 · même quand tout » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 45 · même quand tout »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m45" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_45/Emma_Delune_Officiel_45.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m46" data-son="m46" style="--i:5;--c1:#d2b12a;--c2:#e17871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 46 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-46.html"><img src="../_site/miniatures/clip-46.jpg" alt="" width="28" height="50" loading="lazy">n° 46 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="akoehdbkegfdagpqmhcinnhndacjgniibnnjmiadjnllkghifena7imnlriimjnnlmkljlphihelehgojklqoefcjqmignqknqomgpkljijtoizwvzryxsytxwqynywowoyysyswyszsxypxrvyowsvyquttwqyr" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 46 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 46 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m46" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_46/Emma_Delune_Officiel_46.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m47" data-son="m47" style="--i:6;--c1:#69c67b;--c2:#11aba6">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 47 · De profil dans la lumière dorée</h2>
+    <p class="piste-meta"><span class="duree">1:16</span> · 1,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-47.html"><img src="../_site/miniatures/clip-47.jpg" alt="" width="28" height="50" loading="lazy">n° 47 · De profil dans la lumière dorée</a></p>
+    <div class="onde onde-cliquable" data-pics="qmommmllnooonlmlllmijlnonqvoponmlkkkvzifihfkronnkgmhfsztrtoomioiprkotsldghttosonnkhsnnlpinmjmrnonmopmqqjsopnqnlgetqxnmttpknomlnmnmnkmjkikjonjooqioqiskqtoiooovuqqqrrqnlkmhgnkmnjjgfihhjhfhiikmlnqpnlrqonlonollmpnlnqlmokmmooosolkllmpknnnljtpqnlnikkgjglhkjglijmjjjoopqoijjiioosrwsqowqpoorwqwpvnmnoqwrqvrme" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 47 · De profil dans la lumière dorée » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 47 · De profil dans la lumière dorée »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:16</span></div>
+    <audio preload="none" data-son="m47" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_47/Emma_Delune_Officiel_47.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m48" data-son="m48" style="--i:7;--c1:#bcbb4d;--c2:#db7d76">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 48 · Dans la brume des falaises</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-48.html"><img src="../_site/miniatures/clip-48.jpg" alt="" width="28" height="50" loading="lazy">n° 48 · Dans la brume des falaises</a></p>
+    <div class="onde onde-cliquable" data-pics="8jefedbcdlplkidcilkoofbcagkljbbbgnnnpgfdlqllkg9dknllnh9cgptjegeklpnzkpjwpsnwgolxorpxmonwrtqvjjlsqnkunoprrlrqqltqomupqpuqonvuotuqqmtnoounqpuknownomuorowonpvtouvq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 48 · Dans la brume des falaises » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 48 · Dans la brume des falaises »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m48" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_48/Emma_Delune_Officiel_48.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m49" data-son="m49" style="--i:8;--c1:#8ed46a;--c2:#2cbabc">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 49 · dress on tonight,</h2>
+    <p class="piste-meta"><span class="duree">0:16</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-49.html"><img src="../_site/miniatures/clip-49.jpg" alt="" width="28" height="50" loading="lazy">n° 49 · dress on tonight,</a></p>
+    <div class="onde onde-cliquable" data-pics="00f7uojsprstqifsxwkiwtrpklxyrrpnpqoqedfaqnikpspssfqnoqeorxkgruoqrsqoonikijcdghcovzysrrsqcssusepxxdjtrtk9tykcqprqnoncddiomlswykqnnopnbnmmefttqtouwwvspqopkmkeagc5" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 49 · dress on tonight, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 49 · dress on tonight, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:16</span></div>
+    <audio preload="none" data-son="m49" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_49/Emma_Delune_Officiel_49.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m50" data-son="m50" style="--i:9;--c1:#c3b638;--c2:#39b283">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 50 · Sur scène, entre rouge et bleu</h2>
+    <p class="piste-meta"><span class="duree">0:52</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-50.html"><img src="../_site/miniatures/clip-50.jpg" alt="" width="28" height="50" loading="lazy">n° 50 · Sur scène, entre rouge et bleu</a></p>
+    <div class="onde onde-cliquable" data-pics="248kjqmojdc8ffecdjnqotshdaaigfderrpkgkhifbgec8kpjomlhkggdehefjnqtmonkqpnqqpqromlkmlgplooinlkiifegmjpzvxwwrlvvqopqsrttustqprprrqrlwzuturuuwtrrututtuurrsnnklgmlfb" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 50 · Sur scène, entre rouge et bleu » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 50 · Sur scène, entre rouge et bleu »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:52</span></div>
+    <audio preload="none" data-son="m50" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_50/Emma_Delune_Officiel_50.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m51" data-son="m51" style="--i:0;--c1:#7ec971;--c2:#b29929">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 51 · à toi.</h2>
+    <p class="piste-meta"><span class="duree">0:43</span> · 0,7 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-51.html"><img src="../_site/miniatures/clip-51.jpg" alt="" width="28" height="50" loading="lazy">n° 51 · à toi.</a></p>
+    <div class="onde onde-cliquable" data-pics="dltuglnkgnmklijmfhjvtvtnmilrttjqtmehghrlppnojjutpptlmfgnrstmorgpomplexnfdaqpssoyqpnrsnsntqtmqqomqsslnkphnpknhrsqlqorzqlmkjiwsrqklruvoqutsspmtoqpnkkiopkhemffa841" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 51 · à toi. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 51 · à toi. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:43</span></div>
+    <audio preload="none" data-son="m51" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_51/Emma_Delune_Officiel_51.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m52" data-son="m52" style="--i:1;--c1:#f3a738;--c2:#e77b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 52 · semaines.</h2>
+    <p class="piste-meta"><span class="duree">0:48</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-52.html"><img src="../_site/miniatures/clip-52.jpg" alt="" width="28" height="50" loading="lazy">n° 52 · semaines.</a></p>
+    <div class="onde onde-cliquable" data-pics="adbhhgih9ccifhdhgcbfggcdcfkhgjdikljkiiefjhgkhenjidejikighigh97a7519k8pwrqmahejsjordfdlwrqpffehkzzqrrrqgfbeab99dc969edfukkkjjfhjkkklkmkvpnnljigjxxoppnnxrqqokhie7" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 52 · semaines. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 52 · semaines. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:48</span></div>
+    <audio preload="none" data-son="m52" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_52/Emma_Delune_Officiel_52.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m53" data-son="m53" style="--i:2;--c1:#ddad48;--c2:#db7e77">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 53 · je le sais,</h2>
+    <p class="piste-meta"><span class="duree">0:30</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-53.html"><img src="../_site/miniatures/clip-53.jpg" alt="" width="28" height="50" loading="lazy">n° 53 · je le sais,</a></p>
+    <div class="onde onde-cliquable" data-pics="00pqjnuonpnooxopqkpvrmqmooxoopinumoqnloyttwrxuqyonlhxoqqnqusqrnqrxnrrnrwsprpnpwloqjnutppopqwsuqqvwrptqpoxpqroqurprmnpworqmrwtproqrwlppkrvsqqppryttrquwsxsxzxtsof" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 53 · je le sais, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 53 · je le sais, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:30</span></div>
+    <audio preload="none" data-son="m53" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_53/Emma_Delune_Officiel_53.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m54" data-son="m54" style="--i:3;--c1:#e89b32;--c2:#da726c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 54 · demain.</h2>
+    <p class="piste-meta"><span class="duree">0:30</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-54.html"><img src="../_site/miniatures/clip-54.jpg" alt="" width="28" height="50" loading="lazy">n° 54 · demain.</a></p>
+    <div class="onde onde-cliquable" data-pics="55cb98fhdddigc68aabhbhce9geca89cgcccc5ea9hhgebhebagfhigjhggehb9ghegefhdecgjehd8fdggeghedddefedg69697560017jd6cqwrqnnkcbfdddwjjjkxjaeddgiyrqpomkafaaegezqxlnpqqrm" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 54 · demain. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 54 · demain. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:30</span></div>
+    <audio preload="none" data-son="m54" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_54/Emma_Delune_Officiel_54.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m55" data-son="m55" style="--i:4;--c1:#c9b83b;--c2:#e17b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 55 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-55.html"><img src="../_site/miniatures/clip-55.jpg" alt="" width="28" height="50" loading="lazy">n° 55 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="cmqgkhflhihgejrqojglpnjpgefkinjkfppkojegmpmllilljgqebinomsllolnnnnmmkmpkkjimijiollmqpjjgkrnkiormoqonkolmkjksokyvyztxwvyvyvtypywtwrxxuztxxvztyxsxqxxrwsxxtwswwsys" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 55 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 55 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m55" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_55/Emma_Delune_Officiel_55.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m56" data-son="m56" style="--i:5;--c1:#fe9463;--c2:#a79f2f">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 56 · pas par hasard.</h2>
+    <p class="piste-meta"><span class="duree">0:21</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-56.html"><img src="../_site/miniatures/clip-56.jpg" alt="" width="28" height="50" loading="lazy">n° 56 · pas par hasard.</a></p>
+    <div class="onde onde-cliquable" data-pics="bdfhigosmjgjjggllkkwfdprdjupkjeurjkxigprediiefvpkhelji9ii9soijwlfmuikjnsljsohgxjggggeqrljfhih8lllouglsriiunfccwqjjwmjrqghijghwkheekmiccjivmggzlfnth61bcbgd2acxri" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 56 · pas par hasard. » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 56 · pas par hasard. »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:21</span></div>
+    <audio preload="none" data-son="m56" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_56/Emma_Delune_Officiel_56.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m57" data-son="m57" style="--i:6;--c1:#6bcb7a;--c2:#b1981f">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 57 · quelqu&#x27;un de</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-57.html"><img src="../_site/miniatures/clip-57.jpg" alt="" width="28" height="50" loading="lazy">n° 57 · quelqu&#x27;un de</a></p>
+    <div class="onde onde-cliquable" data-pics="17qsomslk87fwnoflec878myrprp9768mrlvni869knsqifc96bmqokifb8amqqsqlj86bivmnrnogkvmukjrugftrvqrsmsfkrmxuprvedmtqoqvzzkisnzodmlyouentqrorfhtnqzpeigf77drflgi84migb7" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 57 · quelqu&#x27;un de » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 57 · quelqu&#x27;un de »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m57" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_57/Emma_Delune_Officiel_57.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m58" data-son="m58" style="--i:7;--c1:#f27f47;--c2:#978f1a">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 58 · Une robe rouge dans un salon</h2>
+    <p class="piste-meta"><span class="duree">0:15</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-58.html"><img src="../_site/miniatures/clip-58.jpg" alt="" width="28" height="50" loading="lazy">n° 58 · Une robe rouge dans un salon</a></p>
+    <div class="onde onde-cliquable" data-pics="000124435556c978878gfc976aeica8778kda9b88ifba66bghcaababjda998ajfbaa96gf98868djb87568ic77877ifa9da8fhdba7aabbaaab8kdd9affxuvusprutwqjfiezmjlmlkuphklkmtulgg9hmyi" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 58 · Une robe rouge dans un salon » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 58 · Une robe rouge dans un salon »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:15</span></div>
+    <audio preload="none" data-son="m58" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_58/Emma_Delune_Officiel_90.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m59" data-son="m59" style="--i:8;--c1:#c5c246;--c2:#37bc93">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 59 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-59.html"><img src="../_site/miniatures/clip-59.jpg" alt="" width="28" height="50" loading="lazy">n° 59 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="fuulqoqmkllkkrsuukirtpqthjgrmsmnmzpqonknosmpjonuqtpjfqsoqploqnpronomjnolmnkrkgnokonrljmirmnjostlqpnlnmnlkltsoqquruuruquvpsqstpuqqtqutstottruquupvnttpuottovotupk" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 59 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 59 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m59" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_59/Emma_Delune_Officiel_59.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m60" data-son="m60" style="--i:9;--c1:#4eb256;--c2:#23919c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 60 · En trench sous la pluie</h2>
+    <p class="piste-meta"><span class="duree">0:30</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-60.html"><img src="../_site/miniatures/clip-60.jpg" alt="" width="28" height="50" loading="lazy">n° 60 · En trench sous la pluie</a></p>
+    <div class="onde onde-cliquable" data-pics="dccba8it99dvywuvvyzzwuyswuuwywttvuuttstwtwvvusqfedcc9a99bcoiqqoptpkggfhgahgddddcbca76666667665cojgee9bgnfca888765455435qpmnponnrgegheccdec987aa76ajgfdaafmifeddd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 60 · En trench sous la pluie » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 60 · En trench sous la pluie »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:30</span></div>
+    <audio preload="none" data-son="m60" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_60/Emma_Delune_Officiel_60.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m61" data-son="m61" style="--i:0;--c1:#c9b83b;--c2:#e17b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 61 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-61.html"><img src="../_site/miniatures/clip-61.jpg" alt="" width="28" height="50" loading="lazy">n° 61 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="cmqgkhflhihgejrqojglpnjpgefkinjkfppkojegmpmllilljgqebinomsllolnnnnmmkmpkkjimijiollmqpjjgkrnkiormoqonkolmkjksokyvyztxwvyvyvtypywtwrxxuztxxvztyxsxqxxrwsxxtwswwsys" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 61 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 61 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m61" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_61/Emma_Delune_Officiel_61.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m62" data-son="m62" style="--i:1;--c1:#f98f87;--c2:#bd9122">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 62 · Tirée par la main dans la rue</h2>
+    <p class="piste-meta"><span class="duree">0:12</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-62.html"><img src="../_site/miniatures/clip-62.jpg" alt="" width="28" height="50" loading="lazy">n° 62 · Tirée par la main dans la rue</a></p>
+    <div class="onde onde-cliquable" data-pics="0if9ilieniguqme9ijtrchjkjsoqifakvlgjifnrkdc9lsqlbmmgurqkebbzpliihiwoid9lnrnbjjgnsqmfc9tslfkhernid9gksqeikmhxqqieamzrjqmjpwmebcmtrlbkkfrqrjfbcxojhkgiwskf9knsobkf" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 62 · Tirée par la main dans la rue » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 62 · Tirée par la main dans la rue »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:12</span></div>
+    <audio preload="none" data-son="m62" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_62/Emma_Delune_Officiel_62.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m63" data-son="m63" style="--i:2;--c1:#baba4e;--c2:#da7c75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 63 · En tailleur rouille, au micro ancien</h2>
+    <p class="piste-meta"><span class="duree">0:49</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-63.html"><img src="../_site/miniatures/clip-63.jpg" alt="" width="28" height="50" loading="lazy">n° 63 · En tailleur rouille, au micro ancien</a></p>
+    <div class="onde onde-cliquable" data-pics="8jfdeebcckplkjccgkknogbbaekljabafmolqegdkqmmkebckmlkoh9cgnsjfgdkmomzlpivpsnwgnlxnrowmomvqtpvjikrpnivmpntqmqrqmsromsqqosromuupttqpntooouoppuknnvonmuoqovonnuuntvr" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 63 · En tailleur rouille, au micro ancien » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 63 · En tailleur rouille, au micro ancien »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:49</span></div>
+    <audio preload="none" data-son="m63" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_63/Emma_Delune_Officiel_63.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m64" data-son="m64" style="--i:3;--c1:#e4b22f;--c2:#64b76d">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 64 · Dans une laverie, en robe pailletée</h2>
+    <p class="piste-meta"><span class="duree">0:34</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-64.html"><img src="../_site/miniatures/clip-64.jpg" alt="" width="28" height="50" loading="lazy">n° 64 · Dans une laverie, en robe pailletée</a></p>
+    <div class="onde onde-cliquable" data-pics="88fdecjifhlje6geelekcehjiecagjfge7geekpkclkffopokhkjggidgjiggilgfgqjjgeeiiijkjjjjjjhj7d7ba9201amcaoxoppmkagefduihkukdefbjrrooqmifegflizvsmopoponiiiehibee7ecidc8" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 64 · Dans une laverie, en robe pailletée » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 64 · Dans une laverie, en robe pailletée »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:34</span></div>
+    <audio preload="none" data-son="m64" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_64/Emma_Delune_Officiel_64.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m65" data-son="m65" style="--i:4;--c1:#bebc40;--c2:#2db68e">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 65 · nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:52</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-65.html"><img src="../_site/miniatures/clip-65.jpg" alt="" width="28" height="50" loading="lazy">n° 65 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="blrfjjgflhggidfkqqojignomhpjdeelinhnfhrokojfejnnmlmfmimhhqebcmnnlskknnknnmnllkjnpjkhkfnjgjomjmlsmijffrloiioqolqoomjpkmlijksomttzuytytyqzvwvswrxrxpwqxtyuzuwvvxo0" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 65 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 65 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:52</span></div>
+    <audio preload="none" data-son="m65" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_65/Emma_Delune_Officiel_65.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m66" data-son="m66" style="--i:5;--c1:#fa8d6f;--c2:#ad9629">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 66 · Dans une rue pavée, la nuit</h2>
+    <p class="piste-meta"><span class="duree">0:19</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-66.html"><img src="../_site/miniatures/clip-66.jpg" alt="" width="28" height="50" loading="lazy">n° 66 · Dans une rue pavée, la nuit</a></p>
+    <div class="onde onde-cliquable" data-pics="fecehfyojiiiffypfgghkfjjigenxiijijilxhihilhfljjhgwqijhieeuregfglljiigfezjjkyliizmhjhfggittfirwhjjiggpwefgfjffgkigcxojjijilxneffgjhhckgipwhkihighzfggfijggfiggure" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 66 · Dans une rue pavée, la nuit » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 66 · Dans une rue pavée, la nuit »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:19</span></div>
+    <audio preload="none" data-son="m66" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_66/Emma_Delune_Officiel_66.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m67" data-son="m67" style="--i:6;--c1:#fa8d70;--c2:#ae9528">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 67 · tu m&#x27;aimes mal,</h2>
+    <p class="piste-meta"><span class="duree">0:18</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-67.html"><img src="../_site/miniatures/clip-67.jpg" alt="" width="28" height="50" loading="lazy">n° 67 · tu m&#x27;aimes mal,</a></p>
+    <div class="onde onde-cliquable" data-pics="cheznjiiieewqfgghkfhijgfczlihjjiivogihjkgijjjgezmijgheevpegffkkiiigfexlijvpigvqgjiffgifzlhgwpiijjegurefffjegfjhgcwoijijhlurdfeekihdhjfkvnijgjffrrfgffijgegifgvpd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 67 · tu m&#x27;aimes mal, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 67 · tu m&#x27;aimes mal, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:18</span></div>
+    <audio preload="none" data-son="m67" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_67/Emma_Delune_Officiel_67.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m68" data-son="m68" style="--i:7;--c1:#ceb331;--c2:#e07872">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 68 · Même quand tout nous éloigne</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-68.html"><img src="../_site/miniatures/clip-68.jpg" alt="" width="28" height="50" loading="lazy">n° 68 · Même quand tout nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="7iqgieagigffadpopifglqdoi9bgljhnciojqidahnollcjhibod8clonrjgmmllnnklkinnieifkicnoimlthfdcrlmdmpqkqooinmlljirrmuuzvxytyryzqwtuxqwttxsywvyqzxwyqxwryoyurxpzwoxmzyq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 68 · Même quand tout nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 68 · Même quand tout nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m68" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_68/Emma_Delune_Officiel_68.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m69" data-son="m69" style="--i:8;--c1:#deaa45;--c2:#da7c75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 69 · et j&#x27;le sais,</h2>
+    <p class="piste-meta"><span class="duree">0:30</span> · 0,5 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-69.html"><img src="../_site/miniatures/clip-69.jpg" alt="" width="28" height="50" loading="lazy">n° 69 · et j&#x27;le sais,</a></p>
+    <div class="onde onde-cliquable" data-pics="00nphmrqlnnmowmnpjnsslommovnnpgmromonkmwrttrxrqvnnlgvnppmostoomoqvnprmqusoqolovknpimrtoonoowptpnvtrorpomvnppnorsoplmnvnpploutopnoqwkoojpsrooooqxrsroutrwqtzxtrof" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 69 · et j&#x27;le sais, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 69 · et j&#x27;le sais, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:30</span></div>
+    <audio preload="none" data-son="m69" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_69/Emma_Delune_Officiel_69.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m70" data-son="m70" style="--i:9;--c1:#faa854;--c2:#e7837c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 70 · je suis devenu</h2>
+    <p class="piste-meta"><span class="duree">0:46</span> · 0,7 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-70.html"><img src="../_site/miniatures/clip-70.jpg" alt="" width="28" height="50" loading="lazy">n° 70 · je suis devenu</a></p>
+    <div class="onde onde-cliquable" data-pics="pqslwoknkuprrtlrkrnpksndqgzutotiolqssntneoettsptmomfrtpmloqooppnjnikorlkgjmtqrlijjlggltqunskogrnulqmrqqwqsqrdpjpruntnrspuotntiqgosrouprqoupspqmrlsrqmqomqntososj" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 70 · je suis devenu » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 70 · je suis devenu »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:46</span></div>
+    <audio preload="none" data-son="m70" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_70/Emma_Delune_Officiel_70.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m71" data-son="m71" style="--i:0;--c1:#80d175;--c2:#b99f27">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 71 · quelqu&#x27;un de</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-71.html"><img src="../_site/miniatures/clip-71.jpg" alt="" width="28" height="50" loading="lazy">n° 71 · quelqu&#x27;un de</a></p>
+    <div class="onde onde-cliquable" data-pics="17lvflril87asloeiaf878fvqnot9868grhrmi868foqsfdda6aksolfee89iooqqhn96chqimknnfiwmnljpvjdqnqmnologimitooosgcmomlnrvxmfnktndigwiufkqlqisggommznfhdg769uilkja4qlja7" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 71 · quelqu&#x27;un de » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 71 · quelqu&#x27;un de »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m71" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_71/Emma_Delune_Officiel_71.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m72" data-son="m72" style="--i:1;--c1:#eeae3d;--c2:#e88078">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 72 · Dessinée, à la fenêtre, un téléphone</h2>
+    <p class="piste-meta"><span class="duree">1:02</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-72.html"><img src="../_site/miniatures/clip-72.jpg" alt="" width="28" height="50" loading="lazy">n° 72 · Dessinée, à la fenêtre, un téléphone</a></p>
+    <div class="onde onde-cliquable" data-pics="6cde9iegceoyenyiqwiqufnweruhpuitretriutbrrdtpkusnwriwqjvojsrnwpmupmworwnnwnnwlqymoxmlzmmwloxlnvopwnqxnowopqgfiignkckibehejhdnkihhfmlilhelmifedjijjggmnmlkspmrqmspmtqmuqnvqmtpouopvpnvoovlpwpmxpqwoqxootlmullvmmvlnxnpxnoypownnuopwmovnmvknxlnwoqvoqtmqsmrrnssoruottotsqutpssrtqpvrouomuontpptnnuqqupqworqoh8" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 72 · Dessinée, à la fenêtre, un téléphone » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 72 · Dessinée, à la fenêtre, un téléphone »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:02</span></div>
+    <audio preload="none" data-son="m72" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_72/Emma_Delune_Officiel_72.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m73" data-son="m73" style="--i:2;--c1:#d0b42c;--c2:#e27972">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 73 · quand je pense</h2>
+    <p class="piste-meta"><span class="duree">1:02</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-73.html"><img src="../_site/miniatures/clip-73.jpg" alt="" width="28" height="50" loading="lazy">n° 73 · quand je pense</a></p>
+    <div class="onde onde-cliquable" data-pics="6811nnonnoo7259fjogdchcb8bgidagf9f899dmnjnlidga9hjkngakkhb89aceihekghkbabkmkihmgge899ghkklemgi8fgffgea7pja766gkgmjjjqifffjkjfmiinfljhhjifhiioheidcja9mfci8ckmlgfjkijsjfcecbacooemid9kimmmgjmnlllleemkjijjgggfiqomlgpupvtrvtnvqrvslvsqwqnvnovqkwpnwlmvnlwpoxopypqxnnypoyqnyonxmmylkzkmylkxlmymlznlxikymgzmoyj" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 73 · quand je pense » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 73 · quand je pense »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:02</span></div>
+    <audio preload="none" data-son="m73" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_73/Emma_Delune_Officiel_73.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m74" data-son="m74" style="--i:3;--c1:#75c974;--c2:#b19823">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 74 · someone good</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-74.html"><img src="../_site/miniatures/clip-74.jpg" alt="" width="28" height="50" loading="lazy">n° 74 · someone good</a></p>
+    <div class="onde onde-cliquable" data-pics="kuisrmqfaatntimijccbftxpnxidabeqmsroiaadsounkifcbgposlkgedfosrtppjc9entonsmpioqnumnssjjspuqrsnrimqnwvrsuhgotprruyxmksnxqgmlxouiospsmsikqpnzqhjgkb9dslknjf7jolhdb" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 74 · someone good » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 74 · someone good »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m74" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_74/Emma_Delune_Officiel_74.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m75" data-son="m75" style="--i:4;--c1:#84ce73;--c2:#b79e2d">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 75 · that you found</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-75.html"><img src="../_site/miniatures/clip-75.jpg" alt="" width="28" height="50" loading="lazy">n° 75 · that you found</a></p>
+    <div class="onde onde-cliquable" data-pics="apxlpsmriffvpsjnkkjkjjvwsqzkjhhgsntqrlghhuoxnllmjfiqrvonlkkiousvrrqjgjnvoprosmmvpsppsuqlrrrsqrqqmmootturunjorqtstyytnpqsvlmltruqntqsqsnjmtqswnklljgelvlulqgbxpqm" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 75 · that you found » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 75 · that you found »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m75" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_75/Emma_Delune_Officiel_75.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m76" data-son="m76" style="--i:5;--c1:#7dd27b;--c2:#b9a02d">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 76 · Ce son a été écrit pour toi</h2>
+    <p class="piste-meta"><span class="duree">0:38</span> · 0,6 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-76.html"><img src="../_site/miniatures/clip-76.jpg" alt="" width="28" height="50" loading="lazy">n° 76 · Ce son a été écrit pour toi</a></p>
+    <div class="onde onde-cliquable" data-pics="igmjuopsqmormmljjhosolnlomnolliwlolsmmnopsoliqmoksolnnpmomljkmnkrqpqqosojjimjtkrmooptuuoljmnlmtqkhmhkrrjtrilnsmmooksnjgkkrkooxoljilhljfheeiutllwnkqiedszjsqqpnih" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 76 · Ce son a été écrit pour toi » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 76 · Ce son a été écrit pour toi »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:38</span></div>
+    <audio preload="none" data-son="m76" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_76/Emma_Delune_Officiel_76.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m77" data-son="m77" style="--i:6;--c1:#ceb331;--c2:#e07872">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 77 · cross my mind. Even</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-77.html"><img src="../_site/miniatures/clip-77.jpg" alt="" width="28" height="50" loading="lazy">n° 77 · cross my mind. Even</a></p>
+    <div class="onde onde-cliquable" data-pics="akoehdckfgfdahqpmicinnhndadjgniibnojmiacknlkkgiigena7imnlrijmknnlmklklphhhelfhfpkklqoffciqmifnqlnqongpkljjjtojyvxzrxwtytyusyoyvqwoyxtysxxtzryxqxoxxqwqwxruqwvryq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 77 · cross my mind. Even » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 77 · cross my mind. Even »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m77" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_77/Emma_Delune_Officiel_77.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m78" data-son="m78" style="--i:7;--c1:#7cce76;--c2:#b69d29">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 78 · that you found</h2>
+    <p class="piste-meta"><span class="duree">1:01</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-78.html"><img src="../_site/miniatures/clip-78.jpg" alt="" width="28" height="50" loading="lazy">n° 78 · that you found</a></p>
+    <div class="onde onde-cliquable" data-pics="5432221bnrxkhskrrkmoidaaafwpnrrhgdohbmbdddccegxvvlrmrxvfddcaac8iqsjlstjqlgeaaafcptjpwsilfgiffdaaehnsqpspiflfjfdeceknlxoqusqlnqgebacfentukpnmntjqoikjqskpkunmlorsunkihrnoltummoorpkrniilonolutouoppurjgeljjvlrqoprsuzxxqmjjrnnowulignfkoxnlvtiilqwkprskkwhiiiisrmpmztsihgmegleca9ccotpffso9lkb765xrfkhifdcdc9" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 78 · that you found » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 78 · that you found »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:01</span></div>
+    <audio preload="none" data-son="m78" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_78/Emma_Delune_Officiel_78.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m79" data-son="m79" style="--i:8;--c1:#f9a162;--c2:#e67d76">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 79 · On riait pour</h2>
+    <p class="piste-meta"><span class="duree">0:48</span> · 0,8 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-79.html"><img src="../_site/miniatures/clip-79.jpg" alt="" width="28" height="50" loading="lazy">n° 79 · On riait pour</a></p>
+    <div class="onde onde-cliquable" data-pics="2259jjkizpga9gqkm8axfe655eikjjvme89enflnmuiek66goilgzuqeaepzpmlyrmfb89fgqiwpmaceqypkkxolb8hiicmkjefiklgdcdmkf442552lgqxqlgnjtyqooypmmjirxxwtyrmlolrwpluwtvlynula" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 79 · On riait pour » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 79 · On riait pour »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:48</span></div>
+    <audio preload="none" data-son="m79" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_79/Emma_Delune_Officiel_79.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m80" data-son="m80" style="--i:9;--c1:#d1a31e;--c2:#3eab54">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 80 · Un verre dans une cuisine</h2>
+    <p class="piste-meta"><span class="duree">0:18</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-80.html"><img src="../_site/miniatures/clip-80.jpg" alt="" width="28" height="50" loading="lazy">n° 80 · Un verre dans une cuisine</a></p>
+    <div class="onde onde-cliquable" data-pics="0cbdhddsqmqmkiggnstqqlinnlttsusooklnrqnmjnupowzxtoqrqqswwtutssqorqppnlrrqoqpqqkkrrnqqoplpttnonnoqnoroqttnrrrwsrwrqwlgnoqprqptonqlmnopusqtroqrrstrttqtswxxrlmnlnw" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 80 · Un verre dans une cuisine » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 80 · Un verre dans une cuisine »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:18</span></div>
+    <audio preload="none" data-son="m80" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_80/Emma_Delune_Officiel_89.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m81" data-son="m81" style="--i:0;--c1:#c7be3c;--c2:#37b98c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 81 · Even when everything&#x27;s</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-81.html"><img src="../_site/miniatures/clip-81.jpg" alt="" width="28" height="50" loading="lazy">n° 81 · Even when everything&#x27;s</a></p>
+    <div class="onde onde-cliquable" data-pics="036ciquocejfeccljcgjchicbcdfuqntrlhfddloqslboqnfacccbqm9qo9qhecgspngqtekfbbdllnprfrilahlkhmjfaosgb897qnrookorighimpmfpkmpinmiklkjkimmkejgfkhckpdifafponfknlknskhegeeddosgmmfcimqsuljopnnmmkgiqjmlkjikkjnxrpnkotoutqruoqwprxnnzqrymnwmnxmmxnmxlmvmlvqoxqqwspuomurmttosuntumrvloxkowlkylmymmznmxilznjxnnxo0000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 81 · Even when everything&#x27;s » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 81 · Even when everything&#x27;s »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m81" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_81/Emma_Delune_Officiel_81.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m82" data-son="m82" style="--i:1;--c1:#c7be3d;--c2:#36b98c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 82 · Even when everything&#x27;s</h2>
+    <p class="piste-meta"><span class="duree">0:59</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-82.html"><img src="../_site/miniatures/clip-82.jpg" alt="" width="28" height="50" loading="lazy">n° 82 · Even when everything&#x27;s</a></p>
+    <div class="onde onde-cliquable" data-pics="29mygjhdmjjhidgwsvlfksuhujdellqlnfpsoukednsronhomlevd9lrtptjkrnpqopmnmmqikjiphihrnoosphhfksokjrynsrqojronlnpyrlyytxsxzqzuwwpxqvxovsvysyvrxqywtypywpxoxwqyruxowst" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 82 · Even when everything&#x27;s » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 82 · Even when everything&#x27;s »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m82" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_82/Emma_Delune_Officiel_82.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m83" data-son="m83" style="--i:2;--c1:#f07f29;--c2:#8c9113">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 83 · En chemise blanche, sur une banquette</h2>
+    <p class="piste-meta"><span class="duree">0:08</span> · 0,1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-83.html"><img src="../_site/miniatures/clip-83.jpg" alt="" width="28" height="50" loading="lazy">n° 83 · En chemise blanche, sur une banquette</a></p>
+    <div class="onde onde-cliquable" data-pics="0ccituzurpjmjfe9bka887898b76ca8b9986ac7c9bebefbaa8hdccaabafbaigdc99a98898788decbaahcbaa798ea9ifda8a87bacccbbbgec9bdcaa87aaae98899e9ajfdb8b99dcefeddd700000000000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 83 · En chemise blanche, sur une banquette » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 83 · En chemise blanche, sur une banquette »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:08</span></div>
+    <audio preload="none" data-son="m83" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_83/Emma_Delune_Officiel_83.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m84" data-son="m84" style="--i:3;--c1:#ceb32f;--c2:#df7871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 84 · Fin</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-84.html"><img src="../_site/miniatures/clip-84.jpg" alt="" width="28" height="50" loading="lazy">n° 84 · Fin</a></p>
+    <div class="onde onde-cliquable" data-pics="cmmfhcfheig9bmoqkgekoimjacdmiimchojpidahnolldkgh9pc8gkomriimknmmmklklpgiidmegjojmmslefcnnofknqkqpnkmnkljiqrmtuzwwysyuwzqwwrxqwwoxuvzsxvvzryxrxpxxowtuyquurwryzmk" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 84 · Fin » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 84 · Fin »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m84" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_84/Emma_Delune_Officiel_84.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m85" data-son="m85" style="--i:4;--c1:#15c5b4;--c2:#109bec">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 85 · En veste noire, la bouche ouverte</h2>
+    <p class="piste-meta"><span class="duree">0:14</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-85.html"><img src="../_site/miniatures/clip-85.jpg" alt="" width="28" height="50" loading="lazy">n° 85 · En veste noire, la bouche ouverte</a></p>
+    <div class="onde onde-cliquable" data-pics="2443fqqpwyyzggaffes8scosfu7tj7gcddb55352323ehgilnnk887492j8gn7o6lddm57789996954222275447cea45274432847398462c66j5k5fj7a4c79i5f67f7gacg5lhb84jdef6i9cnlkj82000000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 85 · En veste noire, la bouche ouverte » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 85 · En veste noire, la bouche ouverte »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:14</span></div>
+    <audio preload="none" data-son="m85" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_85/Emma_Delune_Officiel_85.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m86" data-son="m86" style="--i:5;--c1:#9fc55e;--c2:#37b58d">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 86 · Tonight,</h2>
+    <p class="piste-meta"><span class="duree">1:18</span> · 1,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-86.html"><img src="../_site/miniatures/clip-86.jpg" alt="" width="28" height="50" loading="lazy">n° 86 · Tonight,</a></p>
+    <div class="onde onde-cliquable" data-pics="ekddc99gggice9bcfgihgffeb9dk865aeac89dfggghhgfgfgegihgfgfihginnojggfefggfgilifcgbclkjililgcdkrmnljjflknphmljecdjojkmhmgclnmgokjhcdlmmojiniliimkkmmgdckjnllqmqilnminkplnjikkjklnhlgjcfmckdjooflllpqhcdaaioimedilnlhkooonkdkjkklkjjmssokupstnxmwrrumzlvnqtnxnurnslxltssxqxswsmxqxqtrqwnvqtspwpwoswzyptswplwrum" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 86 · Tonight, » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 86 · Tonight, »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:18</span></div>
+    <audio preload="none" data-son="m86" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_86/Emma_Delune_Officiel_86.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m87" data-son="m87" style="--i:6;--c1:#fa9a85;--c2:#bb9c24">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 87 · Au micro ancien, dans les lumières</h2>
+    <p class="piste-meta"><span class="duree">0:15</span> · 0,2 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-87.html"><img src="../_site/miniatures/clip-87.jpg" alt="" width="28" height="50" loading="lazy">n° 87 · Au micro ancien, dans les lumières</a></p>
+    <div class="onde onde-cliquable" data-pics="19ggd8ggfcwumkjihghfccagiifdffccyummmjjkjjeebvtlkkiighibjifedgfdc86ysnmljqwnlkjhvvmllkjihheegjjggehfdaywklljihghiiiutkjkjmzkhfdctwhihhhf7ws88d66565444wi00000000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 87 · Au micro ancien, dans les lumières » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 87 · Au micro ancien, dans les lumières »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:15</span></div>
+    <audio preload="none" data-son="m87" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_87/Emma_Delune_Officiel_87.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m88" data-son="m88" style="--i:7;--c1:#7dcb73;--c2:#b39b29">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">n° 88 · that you found</h2>
+    <p class="piste-meta"><span class="duree">1:01</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-88.html"><img src="../_site/miniatures/clip-88.jpg" alt="" width="28" height="50" loading="lazy">n° 88 · that you found</a></p>
+    <div class="onde onde-cliquable" data-pics="00332cgtxpiuqrtomrqgeeeetuqntqjmpngoeghhhgfkrvxsrsmyzphhgfegdfltrnqwsopqigdffijvpqrxslojkljjgdffnnsqtusmloinigifjnpowstvtrqrsjifefhgpstorqoouksrlmlpulrowspoqsstrnlksrrqrvtqsruroqrlknoqsktwtyttruvpjihrostlwrtssuyywvpnnptqouxunlmolmvwnrvqkmqsuostroqukkknlwqqosztskjingnoifedfgstqjjurconeaa8xuipmmd00000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 88 · that you found » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 88 · that you found »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:01</span></div>
+    <audio preload="none" data-son="m88" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_88/Emma_Delune_Officiel_88.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m89" data-son="m89" style="--i:8;--c1:#ceb32f;--c2:#df7871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Emma Delune · morceau 13</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="cmmfhcfheig9bmoqkgekoimjacdmiimchojpidahnolldkgh9pc8gkomriimknmmmklklpgiidmegjojmmslefcnnofknqkqpnkmnkljiqrmtuzwwysyuwzqwwrxqwwoxuvzsxvvzryxrxpxxowtuyquurwryzmk" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Emma Delune · morceau 13 » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Emma Delune · morceau 13 »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m89" src="../Mp3_Delune/Emma_Delune_Officiel_1.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m90" data-son="m90" style="--i:9;--c1:#ceb32f;--c2:#df7871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Emma Delune · morceau 23</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="cmmfhcfheig9bmoqkgekoimjacdmiimchojpidahnolldkgh9pc8gkomriimknmmmklklpgiidmegjojmmslefcnnofknqkqpnkmnkljiqrmtuzwwysyuwzqwwrxqwwoxuvzsxvvzryxrxpxxowtuyquurwryzmk" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Emma Delune · morceau 23 » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Emma Delune · morceau 23 »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m90" src="../Mp3_Delune/Emma_Delune_Officiel_2.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m91" data-son="m91" style="--i:0;--c1:#f7a541;--c2:#e77d75">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Emma Delune · morceau 33</h2>
+    <p class="piste-meta"><span class="duree">0:20</span> · 0,3 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="59dcjklmntsrsonnmmnymmosqqoonmjnlnojwrqrprqnqquwnmsutxvsrqppsssqurrqqpnnnnyqnpsqqponmkmlnojvqsssrqmomuvmmruuwvsrqtvqprrziedbae8999accjgj999f778hhcajb9887c776531" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Emma Delune · morceau 33 » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Emma Delune · morceau 33 »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:20</span></div>
+    <audio preload="none" data-son="m91" src="../Mp3_Delune/Emma_Delune_Officiel_3.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m92" data-son="m92" style="--i:1;--c1:#ceb32f;--c2:#df7871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Emma Delune · morceau 43</h2>
+    <p class="piste-meta"><span class="duree">1:00</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="cmmfhcfheig9bmoqkgekoimjacdmiimchojpidahnolldkgh9pc8gkomriimknmmmklklpgiidmegjojmmslefcnnofknqkqpnkmnkljiqrmtuzwwysyuwzqwwrxqwwoxuvzsxvvzryxrxpxxowtuyquurwryzmk" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Emma Delune · morceau 43 » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Emma Delune · morceau 43 »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:00</span></div>
+    <audio preload="none" data-son="m92" src="../Mp3_Delune/Emma_Delune_Officiel_4.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m93" data-son="m93" style="--i:2;--c1:#f7886b;--c2:#ab921d">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Emma Delune · morceau 53</h2>
+    <p class="piste-meta"><span class="duree">1:04</span> · 1 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="nfffgvihykwggwglv9zfkvd9vgsilxjjvdthkxaixgxejwijwjullwedwiwgfzfjwfsigtigvjvgfugju7xflvjitjsh4edde9qhvsjfwhveidddvewghudaudtghwiktdthduefvjsgdugcucuilufcugtiewi9vdsfjwtiwvtiwwsiujxikvhctkvfgwgithsjlsfjwktifthktcuemsdjqlqhjrljsgqent9isksfksjiqhrimsjeqjsfesflqisiliccccce6debdbacbgd7ddabcce67fefdacchfda" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Emma Delune · morceau 53 » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Emma Delune · morceau 53 »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:04</span></div>
+    <audio preload="none" data-son="m93" src="../Mp3_Delune/Emma_Delune_Officiel_5.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m94" data-son="m94" style="--i:3;--c1:#ef9b4b;--c2:#da7871">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">A Generation Connecter</h2>
+    <p class="piste-meta"><span class="duree">5:15</span> · 12,6 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="8358be978eaee8ddd79f96c88bbbbbcccdeccfghgifhfhfggefjijiiijikfdfknlllmklllkmklkkkljkjjebadddddcefiiijjifeddecfefgec9djmlmklkmmmlllllllkkkpkbc9gdddcfcgehdcbeeedglmmmnmlmlmmmmmmmmnmdi98d9ghdggjjffhkjjkkkkjkmoponnnoooponoohhnnpoopnoooojkciidefcgfqsrpnoooopononnmoooppoldi5cedmhgjlblimdah8lje5gznjeesywyvx" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « A Generation Connecter » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « A Generation Connecter »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 5:15</span></div>
+    <audio preload="none" data-son="m94" src="../musique/A%20Generation%20Connecter.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m95" data-son="m95" style="--i:4;--c1:#d7aa29;--c2:#dd756f">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">A les mots</h2>
+    <p class="piste-meta"><span class="duree">2:53</span> · 3,4 Mo · Epic Poem Cover</p><p class="piste-orig">Titre d’origine : « Между словами (Премьера клипа 2026) »</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="6fckkb97egqhc97edojgdcldpeb9idftlpgejhumrhiipnjrg94b796822c7gggknspoqrjitqololmqopnnmqpmpqotsnlqoonrqooqooqlqlogmeg3eeekmlmjngnonmnjhmkljmijnmojrhi94445268acmnssllonmnprloploqkqlphltmnlrsvplnknlnomnkokojimnflkaa6b97qromrkovuroqjqqormrff767rrtusostnnxzwsvpowsuqtlorfb689olktjrksomwxnquqtmukkwldadeqpf6" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « A les mots » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « A les mots »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 2:53</span></div>
+    <audio preload="none" data-son="m95" src="../musique/0%20A%20les%20mots.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m96" data-son="m96" style="--i:5;--c1:#fc9070;--c2:#b1980b">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">A Symphony Without Time</h2>
+    <p class="piste-meta"><span class="duree">7:59</span> · 19,2 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="6chfofhkfhgkikjlmkmllvigglkmnqmadbbfecfnnkkkmrgckwzpccghjnlegopoqoqopqopnqoqoggmpopnrqqpoa787c9eddmmmmnmmlnlmmmnmnfejnmnmmnigjdaibfhggcnqqopopooonomonolifnnmonnmnniagbfd9iffic5clqoomnmoooonolnmnmmmlkfjmkmonmmlljmkmklkiikmklklkkekmljkkgejildkikgefjifihkidckfhjklcgihhllidfhifkhieigejjjdacgicjhkhedf963" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « A Symphony Without Time » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « A Symphony Without Time »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 7:59</span></div>
+    <audio preload="none" data-son="m96" src="../musique/A%20Symphony%20Without%20Time.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m97" data-son="m97" style="--i:6;--c1:#c9ae39;--c2:#d77670">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Adagio for Strings</h2>
+    <p class="piste-meta"><span class="duree">4:08</span> · 5,2 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="a889877cb999ab9ckfcbghikmdhibfifggddfibfgfidbacfhfdegdggffgidhieiiiejzumhgfffedcdejheffggghjljlhjjkikijijjkkllkllnpuedcbcbbbacbabaaaacdcciljiijljiijjjijlkklkkljmmnmmklkjjklkmqrlllllkjnsqqqonmmmmmmnnmnnnnmnnooonononnooooooooonnnomnqqpqppoooooooopooooooppooqpqqqqqqrrqqqpqqqrmjhjedcfabbfce9bddgd9bjda77" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Adagio for Strings » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Adagio for Strings »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 4:08</span></div>
+    <audio preload="none" data-son="m97" src="../musique/Adagio%20for%20Strings.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m98" data-son="m98" style="--i:7;--c1:#e89f40;--c2:#da7770">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">barbados Version Fr cool</h2>
+    <p class="piste-meta"><span class="duree">3:40</span> · 3,5 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="016f85ac655fb55gf53gggiefcfdfdbecbedbbhnhfnpffpgnffpohhognhgijifgfkgjggi6girmttlqhwqsltsluourqossntisrrqrumu7ackqmtkrmrqjrkukrhpqjplqssmqqnskqssnomjllsnssnrjsssnstpwrutqpruptjrsosrvos69bhqjrlokopfsirlolooisknqnpmqgqlopmnlpiibe5dcfadfd5ehinijpmnlinmqjnolmgprqnqruwrvovutywzuxnuvqmbjkofcfih76gd94210000" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « barbados Version Fr cool » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « barbados Version Fr cool »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 3:40</span></div>
+    <audio preload="none" data-son="m98" src="../musique/barbados%20Version%20Fr%20cool.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m99" data-son="m99" style="--i:8;--c1:#fea075;--c2:#aea63c">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Beast In My Head</h2>
+    <p class="piste-meta"><span class="duree">4:47</span> · 5,8 Mo · Housenatic</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="9cbabecbcggihghgefdcccbcieefggefecefeefjgefffefiefdffehggfgedghfeghggillkkmmllomlmmmlmnmlmmmlmnnnmnnonponpqpqrrpoopoppqooooopppoooooppooonnooghhjnnnnnonnpqooponpqpnppoqrqpqqqsphisnfjtjffggiuvvvwxwvttttssrmeehiedhedhhfgjljjjiiimnlklmmorrsrqrrrtrqrssssrrqsrqqrrstrsqommonnooulshjgdbgoutssrssrqstuzzh610" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Beast In My Head » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Beast In My Head »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 4:47</span></div>
+    <audio preload="none" data-son="m99" src="../musique/Beast%20In%20My%20Head.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m100" data-son="m100" style="--i:9;--c1:#fda05b;--c2:#e47f78">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Cicatrice d&#x27;or</h2>
+    <p class="piste-meta"><span class="duree">3:12</span> · 7,7 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="016em756bce945a93agsuonrvosxtnpwtkmonlklnooomljkopnqlkmoononkkgekpqoonqqqqonnnrnmummnjhegccgtprmstrrssruutqosstuxtortsvwttpocdgsuogtslqwtiovtptttsqtrutsrqrsrsutllrnefjlmiknptxutxvuyxusouvuuwvqrwvwxwvpsutjrsupuutqrtoqzvprwunowuqmqmporonwkkyuhjkyurpwuuxwuouwvxzutowwvsywuuyvuxwusvvwuwvwtwuvwuvtswwuqm92" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Cicatrice d&#x27;or » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Cicatrice d&#x27;or »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 3:12</span></div>
+    <audio preload="none" data-son="m100" src="../musique/Cicatrice%20d%27or.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m101" data-son="m101" style="--i:0;--c1:#fe938c;--c2:#c29629">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Classic House Techo Hum</h2>
+    <p class="piste-meta"><span class="duree">1:16:36</span> · 183,8 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="diknopplknoioijifuuuxsxnpsoufimtssttrpkpkjrooqqsqsrqrdfiknnmmlinjikopjmqrqnvsunpswvlsrjshusuo8fuuuvsriwwtzuuutjghjkpgpkjmojnlmkglijnsupfnskmsqfjmtmtylkrijpmmngkuqttvpxvikuusvruqosqrrrljpvxqlsqmpkekkxwwuolstmsnplndlkrujktjnxptorqkrqrqqqsqconponknkmnmnmlmmlkklkorstqrrststvkistvpuutprprrwvwsqttwrkorpqp" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Classic House Techo Hum » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Classic House Techo Hum »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 1:16:36</span></div>
+    <audio preload="none" data-son="m101" src="../musique/Classic%20House%20Techo%20Hum%20%28152kbit_Opus%29.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m102" data-son="m102" style="--i:1;--c1:#ef9347;--c2:#d7716b">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Pour certain je suis une connace</h2>
+    <p class="piste-meta"><span class="duree">4:07</span> · 9,9 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="46998997863624438768abbccfccdffgdeedffdffekkgiggjggjgilhjhhkjjfba999cfgoqonsprppsqrsrrqrsopqnknsvtturtsrtsic89ahsppqpqpoqopqoppnpooqiffoqqrqqurr5c9dhlvvvuuttutsttvvtuttuttqiuqqppoiegfddhgheiffjlikih6gd8cdheafef9dccbaacmph98jjikknrrqqrqqrpqrqsrsssstsrqkwvuwuvvuutur9ad987a9pyxzxyxuwwvwwwwwxvvuutrg6511" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Pour certain je suis une connace » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Pour certain je suis une connace »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 4:07</span></div>
+    <audio preload="none" data-son="m102" src="../musique/Pour%20certain%20je%20suis%20une%20connace.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m103" data-son="m103" style="--i:2;--c1:#b8ba4a;--c2:#2cafaa">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Pour que tu m&#x27;aimes encore</h2>
+    <p class="piste-meta"><span class="duree">3:59</span> · 4,5 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="1cfj98dgejcfkklfdcihdflpnlgkkkllklhceiegggeeeb54dehf667hguqosrurmtssurqrsunpqqrqoqqsqoqrkqppqpppprqrojeilfhlklijkonljkmjihmororoorpqpprmnrrtuttrsoejliegijkpuprtsvtrstuuttturstsuvtuwwvsuvsrsuutusuvtrusutptsvwuuuuupuuutsvvtuutvtqtsttttuwttuutuutusuutusuusuuuttuvutsuttutuvuutuuuustwvssuuwrlm87cgozztne3" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Pour que tu m&#x27;aimes encore » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Pour que tu m&#x27;aimes encore »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 3:59</span></div>
+    <audio preload="none" data-son="m103" src="../musique/Pour%20que%20tu%20m%27aimes%20encore.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m104" data-son="m104" style="--i:3;--c1:#e1974f;--c2:#cd746e">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Squelette fond instrumental relaxant</h2>
+    <p class="piste-meta"><span class="duree">4:14</span> · 4,1 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-39.html"><img src="../_site/miniatures/clip-39.jpg" alt="" width="28" height="50" loading="lazy">n° 39 · Contre un mur ocre, en plein soleil</a></p>
+    <div class="onde onde-cliquable" data-pics="2689adeegdeeefkolonloloklokpmmolojmnlphkigkhighhkjhjiehihihmmqnmqnrnopnomsolrlponilrmppoqnqnnrmqnnrnqnoonokmkkmlnkmmklkmjkmjmiklkmknkjmjnmnlkjjlkjliljnkjnijhiklkrqtquqsssxsxsqxmxrturxrwusytytuxszskkgkmrgiiirruvsvrwrtvsvqqsovoruwwuwrvyuwswuuztxvuyuysxxwqjnjlnmmjlmommkkqljrtuyuywwyuysuvuqkkkkvokomova2" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Squelette fond instrumental relaxant » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Squelette fond instrumental relaxant »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 4:14</span></div>
+    <audio preload="none" data-son="m104" src="../musique/Squelette%20fond%20instrumental%20relaxant.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m105" data-son="m105" style="--i:4;--c1:#ed7871;--c2:#a88120">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Yuliet Version Full</h2>
+    <p class="piste-meta"><span class="duree">3:37</span> · 3,5 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="8b989a999a99bccbccbccbdbcdfcdddcbfklklmkkjkljjjiliihjh99a9aajllmmllklmkjklmkkjklfcbccdcijkljkjkljkjklijjjlkfdcdaackmlkjklljklmnllllommfddbdcerpmonopnnmnomnmnpmnmfddddekonnoqopnoqpooopronoodceddckkkkrmmklrolmmpolmmppjjjknlnqrtrssrusqrstssrqstnghihgirrutrsuuurrrsqeeeggggggfgggtywvuvzvutuwvuffggdetsurq" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Yuliet Version Full » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Yuliet Version Full »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 3:37</span></div>
+    <audio preload="none" data-son="m105" src="../musique/Yuliet%20Version%20Full.mp3"></audio>
+  </div>
+</article><article class="piste revele" id="m106" data-son="m106" style="--i:5;--c1:#fe9b4c;--c2:#e67972">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h2 class="piste-titre">Ça m&#x27;apprendra</h2>
+    <p class="piste-meta"><span class="duree">2:29</span> · 6 Mo</p>
+    <p class="piste-vitre">Clip accordé (couleur la plus proche) : <a href="../pages/clip-17.html"><img src="../_site/miniatures/clip-17.jpg" alt="" width="28" height="50" loading="lazy">n° 17 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="55599722b973336a66772234aaefc8debe9dcaahdedghgeeffegfcffeddc8748coolcdniocerokcdnqnonca988a6acniihegiiikrnkhgpqnnprnkfd6342mkedcneeccmedccbmccjljjkokjkjpjiiiecc99acorqpoqlpllqonnmpspsqd9b8a8786635abaa9abrnnnnqqpoqqnlkieeghpnolnqnroorqonneeefcaa75775776785565468xyxxyyyyzzwwvwrcded86666666656665344110" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « Ça m&#x27;apprendra » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « Ça m&#x27;apprendra »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 2:29</span></div>
+    <audio preload="none" data-son="m106" src="../musique/%C3%87a%20m%27apprendra.mp3"></audio>
+  </div>
+</article></section>
+</main>
+<footer class="ruban" aria-label="Ruban des lunes : tous les clips"></footer>
+</body>
+</html>

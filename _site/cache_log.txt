@@ -1,0 +1,4 @@
+Sondes : 194 médias, 194 à sonder
+Sondes : terminé
+Analyses : 194 médias, 88 à analyser
+Analyses : terminé en 3 s, 0 erreur(s)

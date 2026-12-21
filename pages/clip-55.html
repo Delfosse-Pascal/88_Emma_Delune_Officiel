@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-bureau="../../" data-page="fiche" data-icone-page="54" data-famille="pleine-lune">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>« nous éloigne » · clip n° 55 · Sélénophone</title>
+<meta name="description" content="Clip n° 55 d’Emma Delune : sur les toits de Paris.">
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot. capacites.js et ambiances.js sont synchrones (radar, anti-flash) -->
+<script src="../_site/capacites.js"></script>
+<script src="../_site/ambiances.js"></script>
+<link rel="stylesheet" href="../_site/site.css">
+<script src="../../11111111/_Bibliotheque_Sites/sites.js" defer></script>
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script src="../_site/effets.js" defer></script>
+<script src="../_site/lumiere.js" defer></script>
+</head>
+<body class="page-fiche">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="dock" role="toolbar" aria-label="Outils du site">
+  <a id="btn-accueil" class="dock-btn" href="../index.html" aria-label="Accueil"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌂</span></span><span class="dock-lib">Accueil</span></a>
+  <button id="btn-police" class="dock-btn" type="button" aria-label="Changer de police"><span class="dock-ico" aria-hidden="true"><span class="glyphe glyphe-police">Aa</span></span><span class="dock-lib">Didone</span></button>
+  <button id="btn-ambiances" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Thèmes : ouvrir la roue des thèmes"><span class="dock-ico" aria-hidden="true"><span class="glyphe">◐</span></span><span class="dock-lib">Thèmes</span></button>
+  <button id="btn-musique" class="dock-btn" type="button" aria-label="Musique : ouvrir le lecteur en fenêtre"><span class="dock-ico" aria-hidden="true"><i class="eq"><b></b><b></b><b></b></i><span class="glyphe">♫</span></span><span class="dock-lib">Musique</span></button>
+  <button id="btn-console" class="dock-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Console de bord (Ctrl+K)" aria-keyshortcuts="Control+K /"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⌘</span></span><span class="dock-lib">Console</span></button>
+  <button id="btn-hasard" class="dock-btn" type="button" aria-label="Un clip au hasard"><span class="dock-ico" aria-hidden="true"><span class="glyphe">⚄</span></span><span class="dock-lib">Hasard</span></button>
+  <button id="btn-spectacle" class="dock-btn" type="button" aria-haspopup="dialog" aria-label="Spectacle : les clips en plein écran"><span class="dock-ico" aria-hidden="true"><span class="glyphe">✺</span></span><span class="dock-lib">Spectacle</span></button>
+  <a id="btn-suite" class="dock-btn" href="../pages/suite.html" aria-label="Vidéos à la suite"><span class="dock-ico" aria-hidden="true"><span class="glyphe">▶</span></span><span class="dock-lib">À la suite</span></a>
+</div>
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="ancre-menu"></header>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<div id="aurore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="barre-lecture" aria-hidden="true"></div>
+<svg class="filtres" width="0" height="0" aria-hidden="true" focusable="false"><filter id="chaleur"><feTurbulence type="fractalNoise" baseFrequency=".02 .06" numOctaves="2" seed="3"><animate attributeName="baseFrequency" dur="7s" values=".02 .06;.026 .09;.02 .06" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter><filter id="verre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .013" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="contenu" class="fiche">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true"> › </span><a href="../index.html#phase-5">Pleine lune</a><span aria-hidden="true"> › </span><span aria-current="page">Clip n° 55</span></nav>
+<article class="fiche-clip" style="--c1:#af9a90;--c2:#fbfbf7;--c3:#4d474d">
+  <div class="fiche-scene">
+    <div class="ecran"><video id="video" controls preload="none" playsinline poster="../_site/miniatures/clip-55.jpg" width="1080" height="1920" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_55/Emma_Delune_Officiel_55.mp4" data-voix="v55" aria-label="Clip n° 55 d’Emma Delune"></video></div>
+    <figure class="eclipse">
+      <canvas id="eclipse" width="360" height="360" role="img" aria-label="Éclipse sonore : la lune peinte avec l’image du clip ; l’ombre de la Terre suit le niveau du son, la couronne ses seize bandes"></canvas>
+      <figcaption>Éclipse sonore · <span id="eclipse-etat">lancez le clip</span></figcaption>
+    </figure>
+  </div>
+  <div class="fiche-infos panneau">
+    <p class="sur-titre">Clip n° 55 · Pleine lune</p>
+    <h1 id="titre-clip" class="titre-cinetique" aria-label="« nous éloigne »"><span aria-hidden="true"><span class="mot"><span class="l" style="--i:0" data-g="☾">«</span></span> <span class="mot"><span class="l" style="--i:2" data-g="◓">n</span><span class="l" style="--i:3" data-g="◑">o</span><span class="l" style="--i:4" data-g="☽">u</span><span class="l" style="--i:5" data-g="✦">s</span></span> <span class="mot"><span class="l" style="--i:7" data-g="◒">é</span><span class="l" style="--i:8" data-g="◐">l</span><span class="l" style="--i:9" data-g="☾">o</span><span class="l" style="--i:10" data-g="○">i</span><span class="l" style="--i:11" data-g="◓">g</span><span class="l" style="--i:12" data-g="◑">n</span><span class="l" style="--i:13" data-g="☽">e</span></span> <span class="mot"><span class="l" style="--i:15" data-g="●">»</span></span></span></h1>
+    <ul class="puces"><li><span class="puce">⏱ 0:59</span></li><li><span class="puce">▭ 1080 × 1920</span></li><li><a class="puce" href="../index.html?famille=teintes-douces#mur">◐ Teintes douces</a></li><li><span class="puce puce-couleur" style="--p:#af9a90">gris tourterelle #af9a90</span></li><li><span class="puce puce-couleur" style="--p:#fbfbf7">blanc #fbfbf7</span></li><li><span class="puce puce-couleur" style="--p:#4d474d">gris ardoise #4d474d</span></li></ul>
+    <p class="fiche-desc">Clip n° 55 d’Emma Delune, 59 s en 1080 × 1920 (vertical). On la voit sur les toits de Paris. Image claire, contrastée, aux couleurs douces, dominée par le gris tourterelle, le blanc et le gris ardoise (famille « Teintes douces »). Son au registre médium, niveau moyen -14 dB. Au premier dixième, les paroles affichées disent « nous éloigne ».</p>
+    <div class="actions fiche-actions"><button type="button" class="bouton bouton-plein" id="clip-jouer">▶ Lire le clip</button><a class="bouton" href="suite.html#n55">▶ Vidéos à la suite depuis ici</a></div>
+  </div>
+</article>
+<section class="sillage-section panneau revele" aria-labelledby="t-sillage">
+  <h2 id="t-sillage" class="titre-section">Le sillage temporel</h2>
+  <p class="intro">Dix instants du clip, pris à intervalles égaux : un clic vous place à cet instant.</p>
+  <ol class="chrono" style="--planche:url('../_site/miniatures/planche-55.jpg')"><li><button type="button" class="chrono-pose" data-t="2.96" style="--k:0" aria-label="Aller à 0:03"><span class="chrono-img"></span><span class="chrono-t">0:03</span></button></li><li><button type="button" class="chrono-pose" data-t="8.87" style="--k:1" aria-label="Aller à 0:09"><span class="chrono-img"></span><span class="chrono-t">0:09</span></button></li><li><button type="button" class="chrono-pose" data-t="14.79" style="--k:2" aria-label="Aller à 0:15"><span class="chrono-img"></span><span class="chrono-t">0:15</span></button></li><li><button type="button" class="chrono-pose" data-t="20.71" style="--k:3" aria-label="Aller à 0:21"><span class="chrono-img"></span><span class="chrono-t">0:21</span></button></li><li><button type="button" class="chrono-pose" data-t="26.62" style="--k:4" aria-label="Aller à 0:27"><span class="chrono-img"></span><span class="chrono-t">0:27</span></button></li><li><button type="button" class="chrono-pose" data-t="32.54" style="--k:5" aria-label="Aller à 0:33"><span class="chrono-img"></span><span class="chrono-t">0:33</span></button></li><li><button type="button" class="chrono-pose" data-t="38.46" style="--k:6" aria-label="Aller à 0:38"><span class="chrono-img"></span><span class="chrono-t">0:38</span></button></li><li><button type="button" class="chrono-pose" data-t="44.37" style="--k:7" aria-label="Aller à 0:44"><span class="chrono-img"></span><span class="chrono-t">0:44</span></button></li><li><button type="button" class="chrono-pose" data-t="50.29" style="--k:8" aria-label="Aller à 0:50"><span class="chrono-img"></span><span class="chrono-t">0:50</span></button></li><li><button type="button" class="chrono-pose" data-t="56.21" style="--k:9" aria-label="Aller à 0:56"><span class="chrono-img"></span><span class="chrono-t">0:56</span></button></li></ol>
+</section>
+<section class="chanson panneau revele" aria-labelledby="t-chanson"><h2 id="t-chanson" class="titre-section">La chanson du clip</h2><div class="pistes"><article class="piste revele" id="m55" data-son="m55" style="--i:0;--c1:#c9b83b;--c2:#e17b74">
+  <div class="disque" aria-hidden="true"><canvas width="160" height="160"></canvas><span class="disque-etiquette"></span></div>
+  <div class="piste-corps">
+    <h3 class="piste-titre">n° 55 · nous éloigne</h3>
+    <p class="piste-meta"><span class="duree">0:59</span> · 0,9 Mo · Emma Delune</p>
+    <p class="piste-vitre">Clip : <a href="../pages/clip-55.html"><img src="../_site/miniatures/clip-55.jpg" alt="" width="28" height="50" loading="lazy">n° 55 · nous éloigne</a></p>
+    <div class="onde onde-cliquable" data-pics="cmqgkhflhihgejrqojglpnjpgefkinjkfppkojegmpmllilljgqebinomsllolnnnnmmkmpkkjimijiollmqpjjgkrnkiormoqonkolmkjksokyvyztxwvyvyvtypywtwrxxuztxxvztyxsxqxxrwsxxtwswwsys" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Position dans « n° 55 · nous éloigne » : cliquez sur l’onde ou flèches ← →"></div>
+    <div class="piste-commandes"><button type="button" class="son-jouer piste-jouer" aria-label="Écouter « n° 55 · nous éloigne »"><span aria-hidden="true">▶</span></button><span class="piste-temps">0:00 / 0:59</span></div>
+    <audio preload="none" data-son="m55" src="../Emma_Delune_Officiel/Emma_Delune_Officiel_55/Emma_Delune_Officiel_55.mp3"></audio>
+  </div>
+</article></div></section>
+<section class="cousins-section panneau revele" aria-labelledby="t-cousins">
+  <h2 id="t-cousins" class="titre-section">Ses lunes voisines</h2>
+  <p class="intro">Les trois clips dont l’empreinte (lumière, couleurs, son, durée) est la plus proche, d’après la <a href="carte.html">carte</a>.</p>
+  <div class="mur cousins-mur"><article class="icone revele" id="i73" data-i="72" style="--c1:#664534;--c2:#947362;--c3:#ab9389;--i:0">
+  <a class="icone-fig" href="../pages/clip-73.html" data-sillage="72" aria-label="Voir le clip n° 73 « quand je pense »"><img src="../_site/miniatures/clip-73.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-73.html">quand je pense</a></h3>
+  <p class="icone-meta"><span>n° 73</span> · <span>1:02</span> · <span>Teintes douces</span></p>
+</article><article class="icone revele" id="i36" data-i="35" style="--c1:#a57e6d;--c2:#a16442;--c3:#463831;--i:1">
+  <a class="icone-fig" href="../pages/clip-36.html" data-sillage="35" aria-label="Voir le clip n° 36 « nous éloigne »"><img src="../_site/miniatures/clip-36.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-36.html">nous éloigne</a></h3>
+  <p class="icone-meta"><span>n° 36</span> · <span>0:59</span> · <span>Lumière chaude</span></p>
+</article><article class="icone revele" id="i79" data-i="78" style="--c1:#8f8b85;--c2:#99958f;--c3:#ddd8d4;--i:2">
+  <a class="icone-fig" href="../pages/clip-79.html" data-sillage="78" aria-label="Voir le clip n° 79 « On riait pour »"><img src="../_site/miniatures/clip-79.jpg" alt="" width="288" height="512" loading="lazy" decoding="async"><span class="sillage-temps" aria-hidden="true"></span></a>
+  <h3 class="icone-nom"><a href="../pages/clip-79.html">On riait pour</a></h3>
+  <p class="icone-meta"><span>n° 79</span> · <span>0:48</span> · <span>Noir et blanc</span></p>
+</article></div>
+</section>
+<nav class="voisins" aria-label="Clips précédent et suivant"><a class="bouton" href="clip-54.html" rel="prev">← n° 54 · demain.</a><a class="bouton" href="clip-56.html" rel="next">n° 56 · pas par hasard. →</a></nav>
+</main>
+<footer class="ruban" aria-label="Ruban des lunes : tous les clips"></footer>
+</body>
+</html>
