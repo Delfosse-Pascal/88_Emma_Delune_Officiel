@@ -117,7 +117,7 @@ Prérequis : Python 3.12 avec numpy et Pillow, ainsi que ffmpeg pour les médias
 ## Tests (dossier local)
 
 ```
-node _site/tests/banc.mjs tout      # Chrome headless par CDP : socle, modules, réduit, contraste, optique, perf, a11y, capacités, hors-ligne
+node _site/tests/banc.mjs tout      # Chrome headless par CDP : socle, modules, réduit, contraste, optique, perf, a11y, retouches, capacités, hors-ligne
 python _site/tests/verifier_liens.py
 ```
 
